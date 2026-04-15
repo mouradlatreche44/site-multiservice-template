@@ -3,1235 +3,748 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dépannage Chauffage Oise — Chauffe-eau, Radiateurs, Chaudière | Dépannage 60</title>
-  <meta name="description" content="Dépannage chauffage dans l'Oise (60) : chauffe-eau, radiateurs, chaudière, entretien. Intervention rapide, devis gratuit, disponible 7j/7. Dépannage 60." />
-  <meta name="keywords" content="dépannage chauffage Oise, chauffe-eau Oise, radiateur Oise, chaudière Compiègne, plombier chauffagiste 60, entretien chaudière Oise" />
+  <title>Chauffage & Climatisation — Dépannage 60 dans l'Oise</title>
+  <meta name="description" content="Dépannage, entretien et installation chauffage et climatisation dans l'Oise (60). Chaudière, pompe à chaleur, climatisation réversible. Artisans certifiés RGE." />
+  <meta name="keywords" content="chauffage Oise, climatisation 60, chaudière, pompe à chaleur, clim réversible, dépannage chauffage" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="Dépannage Chauffage Oise — Dépannage 60" />
-  <meta property="og:description" content="Intervention rapide chauffage dans tout l'Oise. Chauffe-eau, radiateurs, chaudière. Disponible 7j/7." />
+  <meta property="og:title" content="Chauffage & Climatisation — Dépannage 60" />
+  <meta property="og:description" content="Confort thermique toute l'année dans l'Oise. Dépannage, entretien, installation." />
   <meta property="og:type" content="website" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            'serif': ['DM Serif Display', 'serif'],
-            'sans': ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
           },
           colors: {
-            primary: {
-              50:  '#eef3f9',
-              100: '#d4e0ed',
-              200: '#a9c1db',
-              300: '#7ea2c9',
-              400: '#5383b7',
-              500: '#2d6199',
-              600: '#1e3a5f',
-              700: '#182e4c',
-              800: '#122339',
-              900: '#0c1726'
+            brand: {
+              50:  '#fef2f2', 100: '#fee2e2', 200: '#fecaca', 300: '#fca5a5',
+              400: '#f87171', 500: '#ef4444', 600: '#dc2626', 700: '#b91c1c',
+              800: '#991b1b', 900: '#7f1d1d',
             },
-            accent: {
-              50:  '#fffbeb',
-              100: '#fef3c7',
-              200: '#fde68a',
-              300: '#fcd34d',
-              400: '#fbbf24',
-              500: '#d97706',
-              600: '#b45309',
-              700: '#92400e'
+            ink: {
+              50:  '#f8fafc', 100: '#f1f5f9', 200: '#e2e8f0', 300: '#cbd5e1',
+              400: '#94a3b8', 500: '#64748b', 600: '#475569', 700: '#334155',
+              800: '#1e293b', 900: '#0f172a',
             },
-            cream: '#fdfbf7',
-            dark:  '#1f2937',
-          }
-        }
-      }
-    }
+          },
+        },
+      },
+    };
   </script>
+
   <style>
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; background-color: #fdfbf7; color: #1f2937; }
-    h1, h2, h3 { font-family: 'DM Serif Display', serif; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body { font-family: 'Inter', sans-serif; background: #ffffff; color: #0f172a; overflow-x: hidden; line-height: 1.6; }
+    h1, h2, h3, h4, h5 { font-family: 'Outfit', sans-serif; letter-spacing: -0.02em; }
+    ::selection { background: #dc2626; color: white; }
 
-    #navbar { transition: background-color 0.3s, box-shadow 0.3s; }
-    #navbar.scrolled { background-color: #fdfbf7; box-shadow: 0 1px 12px rgba(0,0,0,0.08); }
-    #navbar.scrolled .nav-link { color: #1e3a5f; }
-    #navbar.scrolled .nav-logo-text { color: #1e3a5f; }
-    #navbar.scrolled .nav-subtitle { color: #6b7280; }
+    #navbar { transition: all 0.35s cubic-bezier(0.4,0,0.2,1); }
+    #navbar.scrolled { background: rgba(255,255,255,0.98); backdrop-filter: blur(14px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+    .nav-link { position: relative; font-weight: 500; color: #334155; transition: color 0.2s ease; font-size: 14px; }
+    .nav-link::after { content:''; position:absolute; bottom:-6px; left:0; width:0; height:2px; background:#dc2626; transition: width 0.3s ease; }
+    .nav-link:hover { color: #dc2626; }
+    .nav-link:hover::after { width: 100%; }
 
-    .dropdown:hover .dropdown-menu { display: block; }
-    .dropdown-menu { display: none; }
+    .section-label { display: inline-flex; align-items: center; gap: 8px; color: #dc2626; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 16px; }
+    .section-label::before { content:''; display:inline-block; width: 24px; height: 1px; background: #dc2626; }
 
-    .stars { color: #d97706; }
+    .btn-primary { display:inline-flex; align-items:center; justify-content:center; gap: 8px; background:#dc2626; color:white; padding: 13px 28px; border-radius: 999px; font-weight:600; font-size:14px; letter-spacing: 0.04em; text-transform: uppercase; transition: all 0.25s cubic-bezier(0.4,0,0.2,1); box-shadow: 0 6px 20px -6px rgba(220,38,38,0.5); }
+    .btn-primary:hover { background:#b91c1c; transform: translateY(-1px); box-shadow: 0 10px 28px -6px rgba(220,38,38,0.6); }
+    .btn-outline-light { display:inline-flex; align-items:center; justify-content:center; gap: 8px; background:transparent; color:white; padding: 12px 28px; border-radius: 999px; font-weight:600; font-size:14px; letter-spacing: 0.04em; text-transform: uppercase; border: 1.5px solid rgba(255,255,255,0.4); transition: all 0.25s ease; }
+    .btn-outline-light:hover { background: white; color: #111827; border-color: white; }
+    .btn-ghost { display:inline-flex; align-items:center; gap: 8px; color:#dc2626; font-weight:600; font-size:13px; letter-spacing: 0.1em; text-transform: uppercase; transition: gap 0.25s ease; }
+    .btn-ghost:hover { gap: 14px; }
 
-    /* FAQ Accordion */
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
-    .faq-answer.open { max-height: 500px; }
-    .faq-chevron { transition: transform 0.3s ease; }
-    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+    .stagger-1 { transition-delay: .08s; }
+    .stagger-2 { transition-delay: .16s; }
+    .stagger-3 { transition-delay: .24s; }
+    .stagger-4 { transition-delay: .32s; }
+
+    .service-card { background:white; border-radius: 16px; overflow:hidden; transition: all 0.4s cubic-bezier(0.23,1,0.32,1); border: 1px solid #f1f5f9; }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -20px rgba(15,23,42,0.18); border-color: #fecaca; }
+    .service-card .service-img { transition: transform 0.6s cubic-bezier(0.23,1,0.32,1); }
+    .service-card:hover .service-img { transform: scale(1.06); }
+
+    .process-card { background:white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px 24px; transition: all 0.3s ease; position: relative; }
+    .process-card:hover { border-color: #dc2626; box-shadow: 0 20px 40px -20px rgba(220,38,38,0.25); transform: translateY(-4px); }
+    .process-badge { position:absolute; top:-14px; right: 20px; background:#dc2626; color:white; font-family:'Outfit',sans-serif; font-weight:600; font-size:12px; letter-spacing:0.1em; padding: 4px 10px; border-radius: 4px; }
+
+    .float-cta { animation: pulseRing 2.4s ease-in-out infinite; }
+    @keyframes pulseRing {
+      0%, 100% { box-shadow: 0 6px 24px rgba(220,38,38,0.45), 0 0 0 0 rgba(220,38,38,0.45); }
+      50% { box-shadow: 0 6px 24px rgba(220,38,38,0.55), 0 0 0 12px rgba(220,38,38,0); }
+    }
+
+    .dropdown:hover .dropdown-menu { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .dropdown-menu { opacity: 0; transform: translateY(8px); pointer-events: none; transition: all 0.2s ease; }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    .hero-overlay { background: linear-gradient(180deg, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0.75) 100%); }
+    .stat-number { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(2.25rem, 4.5vw, 3.5rem); line-height: 1; letter-spacing: -0.03em; color: white; }
+    .topbar { background: #0f172a; color: #cbd5e1; font-size: 12px; letter-spacing: 0.08em; }
   </style>
 </head>
-<body class="font-sans bg-cream">
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar hidden md:block">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-center h-9 text-center">
+    <span class="uppercase tracking-widest text-xs">Artisans multi-services 24h/24 · 7j/7 dans l'Oise (60)</span>
+  </div>
+</div>
 
 <!-- NAVBAR -->
-<nav id="navbar" class="fixed top-0 left-0 right-0 z-50">
+<nav id="navbar" class="sticky top-0 left-0 right-0 z-50 bg-white border-b border-ink-100">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-between h-16 lg:h-18">
-
-      <!-- Logo -->
-      <a href="index.html" class="flex items-center gap-2 flex-shrink-0">
-        <div class="w-9 h-9 bg-accent-500 rounded-lg flex items-center justify-center">
-          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-          </svg>
-        </div>
-        <div>
-          <div class="nav-logo-text font-serif text-xl text-white leading-none">
-            Dépannage <span class="text-accent-400">60</span>
-          </div>
-          <div class="nav-subtitle text-[10px] text-white/70 tracking-widest uppercase leading-none">Plomberie &amp; Électricité</div>
+    <div class="flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
+        <svg viewBox="0 0 48 48" class="w-11 h-11 drop-shadow-md" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60">
+          <defs>
+            <linearGradient id="logoGradNav" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ef4444"/>
+              <stop offset="100%" stop-color="#b91c1c"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#logoGradNav)"/>
+          <rect x="2.5" y="2.5" width="43" height="43" rx="11.5" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <path d="M24 11 L11 21 L11 37 H37 V21 Z" fill="white" stroke="#0f172a" stroke-width="0.8" stroke-linejoin="round"/>
+          <g transform="translate(24 27) rotate(45)" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" fill="none">
+            <path d="M-6 0 L6 0"/>
+            <circle cx="-6.5" cy="0" r="1.8" fill="#0f172a"/>
+            <path d="M6 -1.4 L8 -1.4 L8 1.4 L6 1.4" fill="#0f172a" stroke="none"/>
+          </g>
+          <path d="M26 15 L17 26 H22 L20 33 L29 22 H24 L26 15 Z" fill="#dc2626" stroke="white" stroke-width="0.6" stroke-linejoin="round"/>
+          <circle cx="38" cy="38" r="7" fill="white" stroke="#dc2626" stroke-width="1"/>
+          <text x="38" y="40.6" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="8" fill="#dc2626" letter-spacing="-0.3">60</text>
+        </svg>
+        <div class="leading-tight">
+          <div class="font-heading font-bold text-[15px] sm:text-base text-ink-900 tracking-tight uppercase">Dépannage <span class="text-brand-600">60</span></div>
+          <div class="hidden sm:block text-[10px] text-ink-500 tracking-[0.18em] uppercase font-medium">Artisans multi-services</div>
         </div>
       </a>
 
-      <!-- Desktop Nav -->
-      <div class="hidden lg:flex items-center gap-8">
-        <div class="dropdown relative">
-          <button class="nav-link flex items-center gap-1 text-accent-400 font-semibold transition-colors text-sm">
+      <div class="hidden lg:flex items-center gap-10">
+        <div class="relative dropdown">
+          <button class="nav-link flex items-center gap-1.5">
             Services
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-            </svg>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
           </button>
-          <div class="dropdown-menu absolute top-full left-0 mt-2 w-52 bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
-            <a href="plomberie.html" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-accent-50 hover:text-accent-600 transition-colors text-sm">
-              <span class="text-lg">🔧</span> Plomberie
+          <div class="dropdown-menu absolute top-full left-1/2 -translate-x-1/2 mt-3 w-60 bg-white rounded-xl shadow-2xl border border-ink-100 p-2 z-50">
+            <a href="plomberie.html" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="droplets" class="w-4 h-4 text-brand-600"></i> Plomberie
             </a>
-            <a href="electricite.html" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-accent-50 hover:text-accent-600 transition-colors text-sm">
-              <span class="text-lg">⚡</span> Électricité
+            <a href="electricite.html" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="zap" class="w-4 h-4 text-brand-600"></i> Électricité
             </a>
-            <a href="chauffage.html" class="flex items-center gap-3 px-4 py-3 bg-accent-50 text-accent-600 font-semibold transition-colors text-sm">
-              <span class="text-lg">🔥</span> Chauffage
+            <a href="chauffage.html" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="flame" class="w-4 h-4 text-brand-600"></i> Chauffage
+            </a>
+            <a href="chauffage.html#climatisation" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="snowflake" class="w-4 h-4 text-brand-600"></i> Climatisation
             </a>
           </div>
         </div>
-        <a href="a-propos.html" class="nav-link text-white/90 hover:text-accent-400 font-medium transition-colors text-sm">À propos</a>
-        <a href="contact.html" class="nav-link text-white/90 hover:text-accent-400 font-medium transition-colors text-sm">Contact</a>
+        <a href="a-propos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </div>
 
-      <!-- Phone CTA -->
-      <div class="hidden lg:flex items-center gap-3">
-        <a href="tel:0761183322"
-           class="flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white font-semibold px-4 py-2 rounded-xl text-sm transition-colors shadow-md">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-          </svg>
+      <div class="flex items-center gap-3">
+        <a href="tel:0761183322" class="hidden sm:inline-flex btn-primary">
+          <i data-lucide="phone" class="w-4 h-4"></i>
           07 61 18 33 22
         </a>
+        <button id="burger-btn" class="lg:hidden p-2 rounded-lg text-ink-800" aria-label="Menu">
+          <i id="burger-icon" data-lucide="menu" class="w-7 h-7"></i>
+          <i id="close-icon" data-lucide="x" class="w-7 h-7 hidden"></i>
+        </button>
       </div>
-
-      <!-- Mobile burger -->
-      <button id="burger-btn" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Menu">
-        <svg id="burger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-        </svg>
-      </button>
     </div>
   </div>
 
   <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 shadow-lg">
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-ink-100">
     <div class="px-4 py-4 space-y-1">
-      <button id="mobile-services-btn"
-              class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-gray-700 hover:bg-gray-50 font-medium text-sm">
+      <a href="index.html" class="block px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">Accueil</a>
+      <button id="mobile-services-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">
         Services
-        <svg id="mobile-services-chevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-        </svg>
+        <i id="mobile-services-chevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform"></i>
       </button>
       <div id="mobile-services-menu" class="hidden pl-4 space-y-1">
-        <a href="plomberie.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-gray-600 hover:bg-accent-50 text-sm">🔧 Plomberie</a>
-        <a href="electricite.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-gray-600 hover:bg-accent-50 text-sm">⚡ Électricité</a>
-        <a href="chauffage.html" class="flex items-center gap-2 px-3 py-2 rounded-lg bg-accent-50 text-accent-600 font-semibold text-sm">🔥 Chauffage</a>
+        <a href="plomberie.html" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="droplets" class="w-4 h-4 text-brand-600"></i> Plomberie</a>
+        <a href="electricite.html" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="zap" class="w-4 h-4 text-brand-600"></i> Électricité</a>
+        <a href="chauffage.html" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-brand-600 font-semibold bg-brand-50 text-sm"><i data-lucide="flame" class="w-4 h-4 text-brand-600"></i> Chauffage</a>
+        <a href="chauffage.html#climatisation" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="snowflake" class="w-4 h-4 text-brand-600"></i> Climatisation</a>
       </div>
-      <a href="a-propos.html" class="flex px-3 py-2.5 rounded-lg text-gray-700 hover:bg-gray-50 font-medium text-sm">À propos</a>
-      <a href="contact.html" class="flex px-3 py-2.5 rounded-lg text-gray-700 hover:bg-gray-50 font-medium text-sm">Contact</a>
-      <div class="pt-2">
-        <a href="tel:0761183322"
-           class="flex items-center justify-center gap-2 bg-accent-500 text-white font-semibold px-4 py-3 rounded-xl text-sm w-full">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-          </svg>
-          07 61 18 33 22
-        </a>
-      </div>
+      <a href="a-propos.html" class="block px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">À propos</a>
+      <a href="contact.html" class="block px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">Contact</a>
+      <a href="tel:0761183322" class="block text-center mt-3 btn-primary w-full">
+        07 61 18 33 22
+      </a>
     </div>
   </div>
 </nav>
 
 <!-- HERO -->
-<section class="relative min-h-[65vh] flex items-center justify-center overflow-hidden">
-  <div class="absolute inset-0 bg-gradient-to-br from-primary-800 via-primary-700 to-primary-600"></div>
-  <div class="absolute inset-0 opacity-10">
-    <img src="assets/img/chauffe-eau.jpeg" alt="" class="w-full h-full object-cover" />
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="assets/img/chauffage-chauffe-eau.jpeg" alt="Chauffage et climatisation Oise" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 hero-overlay"></div>
   </div>
-  <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-36">
-    <div class="max-w-2xl">
-      <div class="inline-flex items-center gap-2 bg-red-500/20 border border-red-400/40 rounded-full px-4 py-1.5 mb-6">
-        <span class="w-2 h-2 bg-red-400 rounded-full animate-pulse"></span>
-        <span class="text-red-200 text-sm font-medium">Intervention urgente chauffage — 7j/7 dans l'Oise</span>
-      </div>
-      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-white leading-tight mb-4">
-        Dépannage<br />
-        <span class="text-accent-400">Chauffage</span>
-      </h1>
-      <p class="text-white/80 text-lg sm:text-xl font-light tracking-wide mb-4">
-        Chauffe-eau · Radiateurs · Chaudière · Entretien
-      </p>
-      <p class="text-white/70 text-base sm:text-lg leading-relaxed mb-8 max-w-xl">
-        Dépannage 60 intervient rapidement pour tous vos problèmes de chauffage dans le département de l'Oise (60). Chauffe-eau en panne, radiateur froid, chaudière défectueuse — nos techniciens qualifiés diagnostiquent et réparent vite. Devis gratuit, tarif transparent.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-3 mb-12">
-        <a href="tel:0761183322"
-           class="inline-flex items-center justify-center gap-2 bg-accent-500 hover:bg-accent-600 text-white font-semibold px-6 py-3.5 rounded-xl text-base transition-colors shadow-lg">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-          </svg>
-          Appeler maintenant
-        </a>
-        <a href="contact.html"
-           class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl text-base transition-colors backdrop-blur-sm">
-          Demander un devis gratuit
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-          </svg>
-        </a>
-      </div>
-      <div class="flex flex-wrap gap-3">
-        <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-3 py-2">
-          <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-          </svg>
-          <span class="text-white/90 text-xs font-medium">Intervention &lt;1h</span>
-        </div>
-        <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-3 py-2">
-          <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
-          </svg>
-          <span class="text-white/90 text-xs font-medium">Devis Gratuit</span>
-        </div>
-        <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-3 py-2">
-          <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-          </svg>
-          <span class="text-white/90 text-xs font-medium">Garantie Décennale</span>
-        </div>
-        <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-3 py-2">
-          <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-          </svg>
-          <span class="text-white/90 text-xs font-medium">7j/7</span>
-        </div>
-      </div>
+  <div class="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
+    <div class="inline-flex items-center gap-2 text-brand-300 text-xs font-semibold tracking-[0.2em] uppercase mb-4 reveal">
+      <span class="w-6 h-px bg-brand-300"></span>
+      Confort thermique
     </div>
-  </div>
-</section>
-
-<!-- SERVICE CATEGORIES -->
-<section class="py-16 lg:py-24 bg-cream">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12 lg:mb-16">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Nos prestations</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">Services de chauffage</h2>
-      <p class="text-gray-500 max-w-xl mx-auto text-base leading-relaxed">
-        Du chauffe-eau au circuit de chauffage central, nous intervenons sur toutes vos installations thermiques dans l'Oise.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-
-      <!-- Card 1: Chauffe-eau -->
-      <article class="bg-white rounded-2xl border border-[#e5e2dc] overflow-hidden hover:shadow-lg transition-shadow group">
-        <div class="relative overflow-hidden h-52">
-          <img src="assets/img/chauffe-eau.jpeg"
-               alt="Chauffe-eau — installation et dépannage Oise"
-               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-primary-900/50 to-transparent"></div>
-          <div class="absolute top-3 left-3 bg-accent-500 text-white text-xs font-semibold px-2.5 py-1 rounded-full">Chauffe-eau</div>
-        </div>
-        <div class="p-6">
-          <div class="flex items-center gap-2 mb-4">
-            <div class="w-9 h-9 bg-accent-50 rounded-lg flex items-center justify-center text-xl">🚿</div>
-            <h3 class="font-serif text-xl text-primary-600">Chauffe-eau</h3>
-          </div>
-          <ul class="space-y-2.5 mb-5">
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Installation chauffe-eau Atlantic
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Remplacement ballon d'eau chaude défectueux
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Détartrage et entretien
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Chauffe-eau thermodynamique
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Intervention urgente panne d'eau chaude
-            </li>
-          </ul>
-          <a href="tel:0761183322" class="inline-flex items-center gap-1 text-accent-600 font-semibold text-sm hover:text-accent-700 transition-colors">
-            Nous appeler
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
-          </a>
-        </div>
-      </article>
-
-      <!-- Card 2: Radiateurs -->
-      <article class="bg-white rounded-2xl border border-[#e5e2dc] overflow-hidden hover:shadow-lg transition-shadow group">
-        <div class="relative overflow-hidden h-52">
-          <div class="w-full h-full bg-gradient-to-br from-primary-600 to-primary-800 flex items-center justify-center">
-            <div class="text-center">
-              <div class="text-7xl mb-2">🌡️</div>
-              <div class="text-white/60 text-sm font-medium tracking-wide uppercase">Radiateurs</div>
-            </div>
-          </div>
-          <div class="absolute top-3 left-3 bg-primary-500 text-white text-xs font-semibold px-2.5 py-1 rounded-full">Chauffage central</div>
-        </div>
-        <div class="p-6">
-          <div class="flex items-center gap-2 mb-4">
-            <div class="w-9 h-9 bg-primary-50 rounded-lg flex items-center justify-center text-xl">🔥</div>
-            <h3 class="font-serif text-xl text-primary-600">Radiateurs &amp; chauffage central</h3>
-          </div>
-          <ul class="space-y-2.5 mb-5">
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Purge et entretien de radiateurs
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Remplacement de radiateurs
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Désembouage circuit de chauffage
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Remplacement de vannes thermostatiques
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Diagnostic de pannes de chauffage
-            </li>
-          </ul>
-          <a href="tel:0761183322" class="inline-flex items-center gap-1 text-accent-600 font-semibold text-sm hover:text-accent-700 transition-colors">
-            Nous appeler
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
-          </a>
-        </div>
-      </article>
-
-      <!-- Card 3: Chaudière -->
-      <article class="bg-white rounded-2xl border border-[#e5e2dc] overflow-hidden hover:shadow-lg transition-shadow group">
-        <div class="relative overflow-hidden h-52">
-          <div class="w-full h-full bg-gradient-to-br from-red-700 to-red-900 flex items-center justify-center">
-            <div class="text-center">
-              <div class="text-7xl mb-2">⚙️</div>
-              <div class="text-white/60 text-sm font-medium tracking-wide uppercase">Chaudière</div>
-            </div>
-          </div>
-          <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-semibold px-2.5 py-1 rounded-full">Chaudière</div>
-        </div>
-        <div class="p-6">
-          <div class="flex items-center gap-2 mb-4">
-            <div class="w-9 h-9 bg-red-50 rounded-lg flex items-center justify-center text-xl">⚙️</div>
-            <h3 class="font-serif text-xl text-primary-600">Chaudière</h3>
-          </div>
-          <ul class="space-y-2.5 mb-5">
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Entretien annuel de chaudière
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Diagnostic de pannes
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Remplacement de pièces
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Mise en conformité
-            </li>
-            <li class="flex items-start gap-2.5 text-gray-600 text-sm">
-              <svg class="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-              </svg>
-              Conseil en remplacement de chaudière
-            </li>
-          </ul>
-          <a href="tel:0761183322" class="inline-flex items-center gap-1 text-accent-600 font-semibold text-sm hover:text-accent-700 transition-colors">
-            Nous appeler
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-            </svg>
-          </a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- WHY CHOOSE US -->
-<section class="py-16 lg:py-24 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12 lg:mb-16">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Nos engagements</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">Pourquoi choisir Dépannage 60 ?</h2>
-      <p class="text-gray-500 max-w-xl mx-auto text-base leading-relaxed">
-        Nos techniciens chauffagistes s'engagent à vous offrir un service fiable, rapide et transparent à chaque intervention.
-      </p>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-6 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4">
-          <svg class="w-6 h-6 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-          </svg>
-        </div>
-        <h3 class="font-serif text-lg text-primary-600 mb-2">Intervention rapide</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Moins d'1h sur Compiègne, Creil, Senlis et environs. Votre confort thermique ne peut pas attendre.</p>
-      </div>
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-6 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4">
-          <svg class="w-6 h-6 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
-          </svg>
-        </div>
-        <h3 class="font-serif text-lg text-primary-600 mb-2">Devis transparent</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Tarif communiqué avant toute intervention. Déplacement inclus, aucune surprise sur la facture finale.</p>
-      </div>
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-6 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4">
-          <svg class="w-6 h-6 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-          </svg>
-        </div>
-        <h3 class="font-serif text-lg text-primary-600 mb-2">Techniciens qualifiés</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Chauffagistes expérimentés, couverts par une assurance décennale. Votre installation entre de bonnes mains.</p>
-      </div>
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-6 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4">
-          <svg class="w-6 h-6 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-          </svg>
-        </div>
-        <h3 class="font-serif text-lg text-primary-600 mb-2">Disponibilité 7j/7</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Urgences chauffage le week-end et jours fériés. Parce qu'une panne de chauffage en hiver ne peut pas attendre lundi.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PRICING GUIDE -->
-<section class="py-16 lg:py-24 bg-cream">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12 lg:mb-16">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Tarifs indicatifs</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">Guide des prix chauffage</h2>
-      <p class="text-gray-500 max-w-xl mx-auto text-base leading-relaxed">
-        Des tarifs clairs et transparents. Chaque intervention fait l'objet d'un devis gratuit avant le début des travaux.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-
-      <!-- Col 1: Frais d'intervention -->
-      <div class="bg-white rounded-2xl border border-[#e5e2dc] overflow-hidden">
-        <div class="bg-primary-600 px-6 py-4">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-              </svg>
-            </div>
-            <h3 class="font-serif text-xl text-white">Frais d'intervention</h3>
-          </div>
-        </div>
-        <div class="p-6 space-y-4">
-          <div class="flex items-center justify-between py-3 border-b border-[#e5e2dc]">
-            <span class="text-gray-600 text-sm">Déplacement</span>
-            <span class="font-semibold text-primary-600 text-sm bg-green-50 text-green-700 px-2.5 py-0.5 rounded-full">Inclus</span>
-          </div>
-          <div class="flex items-center justify-between py-3 border-b border-[#e5e2dc]">
-            <span class="text-gray-600 text-sm">Diagnostic</span>
-            <span class="font-semibold text-green-700 text-sm bg-green-50 px-2.5 py-0.5 rounded-full">Gratuit</span>
-          </div>
-          <div class="flex items-center justify-between py-3">
-            <span class="text-gray-600 text-sm">Main d'œuvre</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 50€/h</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Col 2: Réparations courantes -->
-      <div class="bg-white rounded-2xl border border-[#e5e2dc] overflow-hidden">
-        <div class="bg-accent-500 px-6 py-4">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
-              </svg>
-            </div>
-            <h3 class="font-serif text-xl text-white">Réparations courantes</h3>
-          </div>
-        </div>
-        <div class="p-6 space-y-4">
-          <div class="flex items-center justify-between py-3 border-b border-[#e5e2dc]">
-            <span class="text-gray-600 text-sm">Purge radiateurs</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 60€</span>
-          </div>
-          <div class="flex items-center justify-between py-3 border-b border-[#e5e2dc]">
-            <span class="text-gray-600 text-sm">Remplacement thermostat</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 90€</span>
-          </div>
-          <div class="flex items-center justify-between py-3">
-            <span class="text-gray-600 text-sm">Réparation fuite chauffage</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 100€</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Col 3: Installations -->
-      <div class="bg-white rounded-2xl border border-[#e5e2dc] overflow-hidden">
-        <div class="bg-primary-700 px-6 py-4">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-              </svg>
-            </div>
-            <h3 class="font-serif text-xl text-white">Installations</h3>
-          </div>
-        </div>
-        <div class="p-6 space-y-4">
-          <div class="flex items-center justify-between py-3 border-b border-[#e5e2dc]">
-            <span class="text-gray-600 text-sm">Chauffe-eau électrique</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 350€</span>
-          </div>
-          <div class="flex items-center justify-between py-3 border-b border-[#e5e2dc]">
-            <span class="text-gray-600 text-sm">Chauffe-eau thermodynamique</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 1 200€</span>
-          </div>
-          <div class="flex items-center justify-between py-3">
-            <span class="text-gray-600 text-sm">Installation radiateur</span>
-            <span class="font-semibold text-primary-600 text-sm">À partir de 200€</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <p class="text-center text-gray-400 text-sm mt-6">
-      * Prix indicatifs TTC, hors fournitures. Chaque situation est unique — contactez-nous pour un devis personnalisé gratuit.
+    <h1 class="font-heading font-bold text-white text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.05] tracking-tight mb-6 reveal stagger-1">
+      Chauffage & <span class="text-brand-500">Climatisation</span>
+    </h1>
+    <p class="text-white/80 text-lg sm:text-xl font-light mb-3 reveal stagger-2">
+      Confort thermique toute l'année
     </p>
-  </div>
-</section>
-
-<!-- ZONE D'INTERVENTION -->
-<section class="py-16 lg:py-24 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Déplacements</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">Notre zone d'intervention chauffage</h2>
-      <p class="text-gray-500 max-w-xl mx-auto text-base leading-relaxed">
-        Basés à Longueuil-Sainte-Marie (60126), nous intervenons rapidement pour vos dépannages chauffage dans toutes les communes du département de l'Oise.
-      </p>
-    </div>
-    <div class="bg-cream rounded-2xl border border-[#e5e2dc] p-6 lg:p-8">
-      <div class="flex flex-wrap gap-3 mb-6">
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-accent-500 rounded-full"></span>Longueuil-Sainte-Marie
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Compiègne
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Creil
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Beauvais
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Senlis
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Chantilly
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Noyon
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Nogent-sur-Oise
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Clermont
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Crépy-en-Valois
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Pontpoint
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Verberie
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Lacroix-Saint-Ouen
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Chambly
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Lamorlaye
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Gouvieux
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Méru
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-primary-50 border border-primary-100 text-primary-700 px-3 py-1.5 rounded-full text-sm font-medium">
-          <span class="w-1.5 h-1.5 bg-primary-400 rounded-full"></span>Margny-lès-Compiègne
-        </span>
-      </div>
-      <p class="text-gray-500 text-sm border-t border-[#e5e2dc] pt-4 mt-2">
-        Et toutes les communes du département de l'Oise (60). Vous n'êtes pas sûr que nous intervenons chez vous ?
-        <a href="contact.html" class="text-accent-600 font-medium hover:text-accent-700 underline decoration-dotted underline-offset-2">Contactez-nous</a>, nous vous répondons rapidement.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- SITUATIONS D'URGENCE -->
-<section class="py-16 lg:py-20 bg-primary-600">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
-      <span class="inline-block text-accent-400 text-sm font-semibold tracking-widest uppercase mb-3">Urgences</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-white mb-4">Vous êtes dans l'une de ces situations ?</h2>
-      <p class="text-primary-200 max-w-xl mx-auto text-base leading-relaxed">
-        N'attendez pas. Chaque heure compte quand votre chauffage est en panne. Appelez-nous maintenant.
-      </p>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
-      <div class="flex items-start gap-4 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5">
-        <div class="w-10 h-10 bg-red-500/30 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">🚿</div>
-        <div>
-          <h3 class="font-semibold text-white mb-1">Plus d'eau chaude</h3>
-          <p class="text-primary-200 text-sm leading-relaxed">Votre chauffe-eau ne produit plus d'eau chaude ou votre ballon est hors service.</p>
-        </div>
-      </div>
-      <div class="flex items-start gap-4 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5">
-        <div class="w-10 h-10 bg-red-500/30 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">❄️</div>
-        <div>
-          <h3 class="font-semibold text-white mb-1">Radiateur qui ne chauffe plus</h3>
-          <p class="text-primary-200 text-sm leading-relaxed">Un ou plusieurs radiateurs restent froids malgré une chaudière qui semble fonctionner.</p>
-        </div>
-      </div>
-      <div class="flex items-start gap-4 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5">
-        <div class="w-10 h-10 bg-red-500/30 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">💧</div>
-        <div>
-          <h3 class="font-semibold text-white mb-1">Fuite sur le circuit de chauffage</h3>
-          <p class="text-primary-200 text-sm leading-relaxed">Une fuite sur les tuyaux ou les raccords du circuit de chauffage cause des dégâts.</p>
-        </div>
-      </div>
-      <div class="flex items-start gap-4 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5">
-        <div class="w-10 h-10 bg-red-500/30 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">⚙️</div>
-        <div>
-          <h3 class="font-semibold text-white mb-1">Chaudière en panne</h3>
-          <p class="text-primary-200 text-sm leading-relaxed">Votre chaudière s'est arrêtée, affiche un code d'erreur ou ne démarre plus.</p>
-        </div>
-      </div>
-      <div class="flex items-start gap-4 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-5 sm:col-span-2 lg:col-span-1">
-        <div class="w-10 h-10 bg-red-500/30 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">🔊</div>
-        <div>
-          <h3 class="font-semibold text-white mb-1">Bruit anormal dans les canalisations</h3>
-          <p class="text-primary-200 text-sm leading-relaxed">Des bruits de claquements, gargouillements ou sifflements inhabituels dans votre installation.</p>
-        </div>
-      </div>
-    </div>
-    <div class="text-center">
-      <a href="tel:0761183322"
-         class="inline-flex items-center gap-3 bg-accent-500 hover:bg-accent-600 text-white font-bold px-8 py-4 rounded-2xl text-lg transition-colors shadow-xl">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-        </svg>
-        Appeler le 07 61 18 33 22
+    <p class="text-white/70 text-base sm:text-lg max-w-2xl mx-auto mb-10 reveal stagger-3">
+      Dépannage, entretien et installation de chaudières, pompes à chaleur et climatisations réversibles dans l'Oise.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal stagger-4">
+      <a href="tel:0761183322" class="btn-primary">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        07 61 18 33 22
       </a>
-      <p class="text-primary-300 text-sm mt-3">Disponible 7j/7 — Intervention rapide dans tout l'Oise</p>
+      <a href="contact.html" class="btn-outline-light">
+        Demander un devis
+      </a>
     </div>
+  </div>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/60 text-xs tracking-widest uppercase flex flex-col items-center gap-2 animate-bounce">
+    <span>Découvrir</span>
+    <i data-lucide="chevron-down" class="w-4 h-4"></i>
   </div>
 </section>
 
-<!-- MARQUES -->
-<section class="py-14 lg:py-20 bg-cream border-y border-[#e5e2dc]">
+<!-- INTRO CHAUFFAGE -->
+<section class="py-20 lg:py-28 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-10">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Partenaires</span>
-      <h2 class="font-serif text-2xl sm:text-3xl text-primary-600 mb-3">Marques que nous installons &amp; réparons</h2>
-      <p class="text-gray-500 text-base">Nous travaillons avec les grandes marques du chauffage pour vous garantir qualité et durabilité.</p>
-    </div>
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-      <div class="bg-white border border-[#e5e2dc] rounded-2xl p-5 flex flex-col items-center justify-center gap-2 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-2xl">🔵</div>
-        <span class="font-semibold text-primary-600 text-sm text-center">Atlantic</span>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="reveal-left">
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] max-w-md mx-auto lg:mx-0 shadow-2xl">
+          <img src="assets/img/chauffe-eau.jpeg" alt="Chaudière et chauffe-eau" class="w-full h-full object-cover" />
+        </div>
       </div>
-      <div class="bg-white border border-[#e5e2dc] rounded-2xl p-5 flex flex-col items-center justify-center gap-2 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center text-2xl">🟠</div>
-        <span class="font-semibold text-primary-600 text-sm text-center">Thermor</span>
-      </div>
-      <div class="bg-white border border-[#e5e2dc] rounded-2xl p-5 flex flex-col items-center justify-center gap-2 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center text-2xl">🔴</div>
-        <span class="font-semibold text-primary-600 text-sm text-center">De Dietrich</span>
-      </div>
-      <div class="bg-white border border-[#e5e2dc] rounded-2xl p-5 flex flex-col items-center justify-center gap-2 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-2xl">🟢</div>
-        <span class="font-semibold text-primary-600 text-sm text-center">Saunier Duval</span>
-      </div>
-      <div class="bg-white border border-[#e5e2dc] rounded-2xl p-5 flex flex-col items-center justify-center gap-2 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-primary-50 rounded-xl flex items-center justify-center text-2xl">🔷</div>
-        <span class="font-semibold text-primary-600 text-sm text-center">Viessmann</span>
-      </div>
-      <div class="bg-white border border-[#e5e2dc] rounded-2xl p-5 flex flex-col items-center justify-center gap-2 hover:border-accent-300 hover:shadow-md transition-all">
-        <div class="w-12 h-12 bg-yellow-50 rounded-xl flex items-center justify-center text-2xl">🟡</div>
-        <span class="font-semibold text-primary-600 text-sm text-center">Chaffoteaux</span>
+      <div class="reveal-right">
+        <div class="section-label"><span></span>Chauffage</div>
+        <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl leading-tight mb-6">
+          Chaudières, radiateurs<br />& <span class="text-brand-600">thermostats</span>
+        </h2>
+        <p class="text-ink-500 text-base leading-relaxed mb-8">
+          Une panne de chauffage en plein hiver ? Nos chauffagistes qualifiés interviennent rapidement sur tous types d'équipements : chaudière gaz, fioul ou condensation, radiateurs, plancher chauffant, thermostat connecté. Entretien annuel obligatoire, remplacement ou installation complète — nous garantissons un confort thermique optimal et des économies d'énergie.
+        </p>
+        <ul class="space-y-5">
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="flame" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Chaudières toutes marques</h4>
+              <p class="text-ink-500 text-sm">Gaz, fioul, condensation — dépannage et entretien agréés.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="thermometer" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Régulation & thermostats</h4>
+              <p class="text-ink-500 text-sm">Installation de thermostats connectés pour piloter votre confort.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="droplet" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Production ECS</h4>
+              <p class="text-ink-500 text-sm">Chauffe-eau électriques, thermodynamiques et ballons solaires.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="wrench" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Entretien annuel</h4>
+              <p class="text-ink-500 text-sm">Contrat d'entretien conforme à la réglementation en vigueur.</p>
+            </div>
+          </li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CONSEILS PREVENTION -->
-<section class="py-16 lg:py-24 bg-white">
+<!-- SERVICES CHAUFFAGE GRID -->
+<section class="py-20 lg:py-28 bg-ink-50">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12 lg:mb-16">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Prévention</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">Conseils pour entretenir votre chauffage</h2>
-      <p class="text-gray-500 max-w-xl mx-auto text-base leading-relaxed">
-        Un entretien régulier évite les pannes coûteuses et prolonge la durée de vie de votre installation.
-      </p>
+    <div class="text-center mb-14 reveal">
+      <div class="section-label justify-center"><span></span>Nos prestations chauffage</div>
+      <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl mb-4">Un service complet<br class="hidden sm:block" /> pour votre <span class="text-brand-600">confort</span></h2>
     </div>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-7 hover:shadow-md transition-shadow">
-        <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-5 text-3xl">📅</div>
-        <h3 class="font-serif text-xl text-primary-600 mb-3">Entretien annuel de chaudière</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">
-          Faites réviser votre chaudière chaque année par un professionnel qualifié. Cet entretien est <strong class="text-gray-700">obligatoire pour les chaudières à gaz</strong> et permet de détecter les anomalies avant qu'elles ne deviennent des pannes. Il améliore aussi l'efficacité énergétique et réduit votre consommation.
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="service-card reveal stagger-1">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/chauffe-eau.jpeg" alt="Dépannage chaudière" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="flame" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Dépannage chaudière</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Panne, fuite ou démarrage impossible ? Intervention rapide sur toutes marques avec pièces d'origine pour une remise en service durable.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal stagger-2">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/chauffage-chauffe-eau.jpeg" alt="Entretien annuel chaudière" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="calendar-check" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Entretien annuel obligatoire</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Contrat d'entretien obligatoire pour chaudières gaz et fioul. Contrôle, nettoyage et attestation délivrée à chaque visite.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal stagger-3">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/plomberie-installation.jpeg" alt="Remplacement radiateur" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="thermometer" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Remplacement radiateur</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Remplacement de radiateurs fonte, acier ou basse température. Purge, équilibrage et mise en service pour un rendement optimal.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal stagger-4">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/renovation-sdb.jpeg" alt="Installation pompe à chaleur" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="leaf" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Installation pompe à chaleur</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">PAC air/eau ou air/air, solution économique et écologique éligible aux aides MaPrimeRénov' et CEE.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CLIMATISATION -->
+<section id="climatisation" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="reveal-left order-2 lg:order-1">
+        <div class="section-label"><span></span>Climatisation</div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center">
+            <i data-lucide="snowflake" class="w-6 h-6 text-brand-600"></i>
+          </div>
+          <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl leading-tight">
+            Fraîcheur <span class="text-brand-600">maîtrisée</span>
+          </h2>
+        </div>
+        <p class="text-ink-500 text-base leading-relaxed mb-8">
+          Face aux étés de plus en plus chauds, nous installons et entretenons des climatisations réversibles performantes et silencieuses. Nos techniciens habilités fluides frigorigènes vous conseillent sur le dimensionnement adapté à votre logement : monosplit, multisplit, gainable. Solution 2-en-1 : climatisation l'été, chauffage d'appoint l'hiver.
         </p>
+        <ul class="space-y-5">
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="snowflake" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Clim réversible</h4>
+              <p class="text-ink-500 text-sm">Confort 4 saisons avec les marques leaders du marché.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="wind" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Silencieux & discret</h4>
+              <p class="text-ink-500 text-sm">Unités intérieures et extérieures à faible niveau sonore.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Air purifié</h4>
+              <p class="text-ink-500 text-sm">Filtres antibactériens et traitement de l'air intérieur.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="leaf" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Écologique</h4>
+              <p class="text-ink-500 text-sm">Fluides R32 nouvelle génération à faible impact environnemental.</p>
+            </div>
+          </li>
+        </ul>
       </div>
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-7 hover:shadow-md transition-shadow">
-        <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-5 text-3xl">🌡️</div>
-        <h3 class="font-serif text-xl text-primary-600 mb-3">Purger les radiateurs en automne</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">
-          Avant l'hiver, purgez vos radiateurs pour évacuer l'air emprisonné dans le circuit. Un radiateur qui fait des bruits ou qui chauffe moins bien en haut qu'en bas a besoin d'être purgé. Cette opération simple <strong class="text-gray-700">améliore l'efficacité de 10 à 15%</strong> et évite les pannes liées à l'embouage.
-        </p>
-      </div>
-      <div class="bg-cream border border-[#e5e2dc] rounded-2xl p-7 hover:shadow-md transition-shadow">
-        <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-5 text-3xl">💧</div>
-        <h3 class="font-serif text-xl text-primary-600 mb-3">Surveiller la pression du circuit</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">
-          Vérifiez régulièrement la pression de votre circuit de chauffage (visible sur le manomètre de votre chaudière). Elle doit être entre <strong class="text-gray-700">1 et 2 bars au repos</strong>. Une pression trop basse indique souvent une fuite. Agissez dès les premiers signes pour éviter un désembouage coûteux.
-        </p>
+      <div class="reveal-right order-1 lg:order-2">
+        <div class="rounded-2xl overflow-hidden aspect-[4/5] max-w-md mx-auto lg:mx-0 shadow-2xl">
+          <img src="assets/img/renovation-sdb.jpeg" alt="Installation climatisation" class="w-full h-full object-cover" />
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="py-16 lg:py-24 bg-cream">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12 lg:mb-16">
-      <span class="inline-block text-accent-500 text-sm font-semibold tracking-widest uppercase mb-3">Questions fréquentes</span>
-      <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">FAQ Chauffage</h2>
-      <p class="text-gray-500 max-w-xl mx-auto text-base leading-relaxed">
-        Les réponses aux questions les plus fréquentes sur nos interventions chauffage dans l'Oise.
-      </p>
+<!-- SERVICES CLIM GRID -->
+<section class="py-20 lg:py-28 bg-ink-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <div class="section-label justify-center"><span></span>Nos prestations climatisation</div>
+      <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl mb-4">Installation, entretien<br class="hidden sm:block" /> & <span class="text-brand-600">dépannage</span></h2>
     </div>
 
-    <div class="space-y-3" id="faq-container">
-
-      <!-- FAQ 1 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Mon chauffe-eau ne produit plus d'eau chaude, que faire ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Commencez par vérifier que le disjoncteur dédié au chauffe-eau n'a pas sauté dans votre tableau électrique. Si c'est bon, vérifiez que le programmateur (si vous en avez un) est bien réglé sur une plage horaire active. Si le problème persiste, la résistance ou le thermostat interne est peut-être défectueux. Appelez-nous, nous diagnostiquons la panne gratuitement et vous proposons un remplacement ou une réparation selon l'état de votre appareil.
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="service-card reveal stagger-1">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/renovation-sdb.jpeg" alt="Installation clim réversible" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="snowflake" class="w-5 h-5 text-brand-600"></i>
           </div>
         </div>
-      </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Installation clim réversible</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Étude thermique, dimensionnement, pose et mise en service. Monosplit ou multisplit selon votre configuration.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
 
-      <!-- FAQ 2 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Est-il obligatoire de faire entretenir sa chaudière chaque année ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Oui, l'entretien annuel des chaudières à gaz et à fioul est une obligation légale en France (décret n°2009-649). Il doit être effectué par un professionnel qualifié qui délivre une attestation. En cas de sinistre (incendie, intoxication au monoxyde de carbone), l'absence d'entretien peut engager votre responsabilité et invalider votre assurance. Nous réalisons ces entretiens dans tout l'Oise et vous remettons les documents nécessaires.
+      <article class="service-card reveal stagger-2">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/chauffage-chauffe-eau.jpeg" alt="Entretien clim" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="sparkles" class="w-5 h-5 text-brand-600"></i>
           </div>
         </div>
-      </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Entretien & recharge gaz</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Contrôle d'étanchéité, nettoyage des filtres et recharge de fluide frigorigène par technicien habilité.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
 
-      <!-- FAQ 3 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Pourquoi certains de mes radiateurs sont-ils froids alors que la chaudière fonctionne ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Plusieurs causes possibles : de l'air emprisonné dans le radiateur (solution : purge), une vanne thermostatique bloquée ou défectueuse, un circuit mal équilibré, ou un problème d'embouage (dépôts de boues qui obstruent la circulation). La purge est une opération simple que vous pouvez faire vous-même. Si le problème persiste sur plusieurs radiateurs, il s'agit probablement d'un déséquilibre du circuit ou d'un embouage : contactez-nous pour un diagnostic.
+      <article class="service-card reveal stagger-3">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/electricite-tableau.jpeg" alt="Dépannage climatisation" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="wrench" class="w-5 h-5 text-brand-600"></i>
           </div>
         </div>
-      </div>
-
-      <!-- FAQ 4 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Qu'est-ce que le désembouage et quand est-il nécessaire ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Le désembouage consiste à nettoyer le circuit de chauffage en éliminant les boues, calcaires et autres dépôts qui s'accumulent avec le temps. Il est recommandé tous les 5 à 10 ans, ou si vous constatez que vos radiateurs chauffent inégalement, que votre chaudière fait du bruit, que vous devez régulièrement regonfler le circuit, ou que votre facture d'énergie augmente inexplicablement. Nous réalisons des désembouages par injection chimique ou hydrodynamique selon l'état de l'installation.
-          </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Dépannage climatisation</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Clim qui ne refroidit plus, fuite ou erreur système ? Diagnostic et réparation rapide toute l'année.</p>
+          <a href="contact.html" class="btn-ghost">Demander <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
         </div>
-      </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-      <!-- FAQ 5 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Quel est le prix de remplacement d'un chauffe-eau électrique ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Le coût total d'un remplacement de chauffe-eau électrique (fourniture + pose) commence généralement à partir de 350€ TTC pour un modèle standard. Ce prix varie selon la capacité du ballon (50 à 300 litres), la marque, et la complexité de l'installation existante. Nous vous proposons des chauffe-eaux des grandes marques (Atlantic, Thermor, Chaffoteaux) avec garantie fabricant. Contactez-nous pour un devis personnalisé et gratuit.
-          </div>
+<!-- STATS / GARANTIES -->
+<section class="relative py-20 lg:py-28 overflow-hidden bg-ink-900">
+  <div class="absolute inset-0 opacity-[0.15]">
+    <img src="assets/img/chauffage-chauffe-eau.jpeg" alt="" class="w-full h-full object-cover" />
+  </div>
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <div class="section-label justify-center" style="color:#f87171"><span style="background:#f87171"></span>Garanties & certifications</div>
+      <h2 class="font-heading font-bold text-white text-3xl sm:text-4xl lg:text-5xl mb-4">Des artisans <span class="text-brand-500">certifiés</span></h2>
+      <p class="text-white/70 max-w-2xl mx-auto">Des qualifications reconnues qui ouvrent droit aux aides de l'État et vous protègent pleinement.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6 text-center">
+      <div class="reveal">
+        <div class="w-16 h-16 mx-auto mb-4 bg-brand-600/20 rounded-2xl flex items-center justify-center border border-brand-500/30">
+          <i data-lucide="leaf" class="w-8 h-8 text-brand-400"></i>
         </div>
+        <div class="stat-number">RGE</div>
+        <div class="text-white/70 text-sm tracking-widest uppercase mt-3">Reconnu Garant de l'Environnement</div>
+        <p class="text-white/50 text-sm mt-2 max-w-xs mx-auto">Accès aux aides MaPrimeRénov' et CEE pour vos travaux.</p>
       </div>
-
-      <!-- FAQ 6 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Intervenez-vous en urgence le week-end pour les pannes de chauffage ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Oui, nous intervenons 7 jours sur 7, week-ends et jours fériés inclus, pour les urgences chauffage. Une panne de chauffe-eau ou de chaudière en plein hiver est une situation d'urgence — nous en sommes conscients et faisons tout pour intervenir dans un délai inférieur à 1 heure sur les communes proches de notre base à Longueuil-Sainte-Marie. Appelez directement le 07 61 18 33 22.
-          </div>
+      <div class="reveal stagger-1">
+        <div class="w-16 h-16 mx-auto mb-4 bg-brand-600/20 rounded-2xl flex items-center justify-center border border-brand-500/30">
+          <i data-lucide="badge-check" class="w-8 h-8 text-brand-400"></i>
         </div>
+        <div class="stat-number">Qualibat</div>
+        <div class="text-white/70 text-sm tracking-widest uppercase mt-3">Qualification bâtiment</div>
+        <p class="text-white/50 text-sm mt-2 max-w-xs mx-auto">Compétences techniques vérifiées et attestées.</p>
       </div>
-
-      <!-- FAQ 7 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Vaut-il mieux réparer ou remplacer un vieux chauffe-eau ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            La règle générale : si votre chauffe-eau a plus de 10 ans et que le coût de réparation dépasse la moitié du prix d'un appareil neuf, le remplacement est souvent plus économique sur le long terme. Un appareil neuf est plus performant, plus économe en énergie, et couvert par une garantie fabricant. En dessous de 10 ans, la réparation est généralement préférable si la panne est isolée. Nous vous conseillons honnêtement après diagnostic.
-          </div>
+      <div class="reveal stagger-2">
+        <div class="w-16 h-16 mx-auto mb-4 bg-brand-600/20 rounded-2xl flex items-center justify-center border border-brand-500/30">
+          <i data-lucide="shield-check" class="w-8 h-8 text-brand-400"></i>
         </div>
+        <div class="stat-number">Décennale</div>
+        <div class="text-white/70 text-sm tracking-widest uppercase mt-3">Assurance 10 ans</div>
+        <p class="text-white/50 text-sm mt-2 max-w-xs mx-auto">Couverture complète sur toutes nos installations.</p>
       </div>
+    </div>
+  </div>
+</section>
 
-      <!-- FAQ 8 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Qu'est-ce qu'un chauffe-eau thermodynamique et est-ce rentable ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Le chauffe-eau thermodynamique fonctionne comme une pompe à chaleur : il extrait la chaleur de l'air ambiant pour chauffer l'eau. Il consomme 2 à 3 fois moins d'électricité qu'un chauffe-eau électrique classique. Son coût d'installation est plus élevé (à partir de 1 200€) mais le retour sur investissement est généralement atteint en 3 à 5 ans grâce aux économies d'énergie. Des aides (MaPrimeRénov', CEE) peuvent réduire significativement le coût d'installation.
-          </div>
+<!-- PROCESSUS -->
+<section class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <div class="section-label justify-center"><span></span>Notre processus</div>
+      <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl mb-4">Une méthode <span class="text-brand-600">éprouvée</span><br class="hidden sm:block" /> du devis au suivi</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="process-card reveal stagger-1">
+        <div class="process-badge">01</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="clipboard-list" class="w-6 h-6 text-brand-600"></i>
         </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Visite technique</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Audit de votre logement, prise de mesures et analyse des besoins thermiques.</p>
       </div>
-
-      <!-- FAQ 9 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Ma chaudière affiche un code d'erreur, que faire ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Les codes d'erreur varient selon la marque et le modèle (De Dietrich, Saunier Duval, Viessmann, Chaffoteaux…). En premier lieu, consultez le manuel de votre chaudière pour identifier le code. Certaines erreurs se résolvent par une simple remise à zéro (bouton reset). Si l'erreur revient ou si vous n'arrivez pas à identifier la cause, ne tentez pas de réparer vous-même — appelez-nous. Nos techniciens connaissent les codes erreurs des principales marques et interviennent rapidement.
-          </div>
+      <div class="process-card reveal stagger-2">
+        <div class="process-badge">02</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="file-text" class="w-6 h-6 text-brand-600"></i>
         </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Devis + aides</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Devis détaillé et accompagnement pour MaPrimeRénov', CEE et éco-prêt.</p>
       </div>
-
-      <!-- FAQ 10 -->
-      <div class="faq-item bg-white border border-[#e5e2dc] rounded-2xl overflow-hidden">
-        <button class="faq-btn w-full flex items-center justify-between px-6 py-5 text-left hover:bg-gray-50 transition-colors">
-          <span class="font-semibold text-primary-600 text-sm sm:text-base pr-4">Le déplacement est-il payant pour une intervention chauffage ?</span>
-          <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-          </svg>
-        </button>
-        <div class="faq-answer px-6 pb-0">
-          <div class="pb-5 text-gray-500 text-sm leading-relaxed border-t border-[#e5e2dc] pt-4">
-            Non, les frais de déplacement sont inclus dans nos interventions. Le diagnostic est également gratuit. Vous ne payez que la main d'œuvre et les pièces éventuellement nécessaires, selon un devis établi avant le début des travaux. Nous vous communiquons toujours le tarif avant d'intervenir : aucune surprise sur votre facture.
-          </div>
+      <div class="process-card reveal stagger-3">
+        <div class="process-badge">03</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="wrench" class="w-6 h-6 text-brand-600"></i>
         </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Pose & mise en service</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Installation soignée, tests complets et formation à l'utilisation.</p>
       </div>
-
+      <div class="process-card reveal stagger-4">
+        <div class="process-badge">04</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="heart-handshake" class="w-6 h-6 text-brand-600"></i>
+        </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Suivi & entretien</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Contrat d'entretien annuel et support technique dans la durée.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- CTA FINAL -->
-<section class="py-16 lg:py-20 bg-accent-50 border-y border-accent-200">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <div class="inline-flex items-center gap-2 bg-accent-100 border border-accent-200 text-accent-700 text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-      </svg>
-      Réponse rapide garantie
-    </div>
-    <h2 class="font-serif text-3xl sm:text-4xl text-primary-600 mb-4">Besoin d'un dépannage chauffage ?</h2>
-    <p class="text-gray-600 text-lg mb-8 max-w-xl mx-auto leading-relaxed">
-      Décrivez-nous votre problème et recevez un devis gratuit, sans engagement. Nous intervenons dans tout le département de l'Oise (60).
+<section class="bg-brand-600 py-16 lg:py-20">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+    <h2 class="font-heading font-bold text-white text-3xl sm:text-4xl lg:text-5xl leading-tight mb-4">
+      Besoin d'un dépannage chauffage ?
+    </h2>
+    <p class="text-white/90 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+      Intervention rapide dans toute l'Oise. Devis gratuit et artisans certifiés à votre écoute 24h/24.
     </p>
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
-      <a href="contact.html"
-         class="inline-flex items-center gap-2 bg-primary-600 hover:bg-primary-700 text-white font-semibold px-7 py-3.5 rounded-xl text-base transition-colors shadow-lg">
-        Contactez-nous
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
-        </svg>
-      </a>
-      <span class="text-gray-400 text-sm">ou</span>
-      <a href="tel:0761183322"
-         class="inline-flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white font-semibold px-7 py-3.5 rounded-xl text-base transition-colors shadow-lg">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-        </svg>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="tel:0761183322" class="inline-flex items-center justify-center gap-2 bg-white text-brand-600 px-8 py-3.5 rounded-full font-semibold text-sm uppercase tracking-wider hover:bg-ink-900 hover:text-white transition-colors">
+        <i data-lucide="phone" class="w-4 h-4"></i>
         07 61 18 33 22
       </a>
-    </div>
-    <div class="flex flex-wrap justify-center gap-4 text-sm text-gray-500">
-      <span class="flex items-center gap-1.5">
-        <svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-        </svg>
-        Devis 100% gratuit
-      </span>
-      <span class="flex items-center gap-1.5">
-        <svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-        </svg>
-        Sans engagement
-      </span>
-      <span class="flex items-center gap-1.5">
-        <svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-        </svg>
-        Réponse en moins d'1h
-      </span>
+      <a href="contact.html" class="btn-outline-light">
+        Demander un devis
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
     </div>
   </div>
 </section>
 
 <!-- FOOTER -->
-<footer class="bg-primary-600 text-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+<footer class="bg-ink-900 text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
 
-      <!-- Col 1: Logo + description + social -->
-      <div>
-        <a href="index.html" class="flex items-center gap-2 mb-4">
-          <div class="w-9 h-9 bg-accent-500 rounded-lg flex items-center justify-center">
-            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-            </svg>
-          </div>
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3 mb-4">
+          <svg viewBox="0 0 48 48" class="w-11 h-11" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60">
+            <defs>
+              <linearGradient id="logoGradFoot" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ef4444"/>
+                <stop offset="100%" stop-color="#b91c1c"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#logoGradFoot)"/>
+            <path d="M24 11 L11 21 L11 37 H37 V21 Z" fill="white"/>
+            <g transform="translate(24 27) rotate(45)" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" fill="none">
+              <path d="M-6 0 L6 0"/>
+              <circle cx="-6.5" cy="0" r="1.8" fill="#0f172a"/>
+              <path d="M6 -1.4 L8 -1.4 L8 1.4 L6 1.4" fill="#0f172a" stroke="none"/>
+            </g>
+            <path d="M26 15 L17 26 H22 L20 33 L29 22 H24 L26 15 Z" fill="#dc2626"/>
+            <circle cx="38" cy="38" r="7" fill="white"/>
+            <text x="38" y="40.6" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="8" fill="#dc2626">60</text>
+          </svg>
           <div>
-            <div class="font-serif text-xl text-white leading-none">Dépannage <span class="text-accent-400">60</span></div>
-            <div class="text-[10px] text-white/50 tracking-widest uppercase leading-none">Plomberie &amp; Électricité</div>
+            <div class="font-heading font-bold text-lg leading-none uppercase">Dépannage <span class="text-brand-500">60</span></div>
+            <div class="text-white/50 text-[10px] tracking-[0.2em] uppercase mt-1">Artisans multi-services</div>
           </div>
-        </a>
-        <p class="text-primary-200 text-sm leading-relaxed mb-5">
-          Artisans plombiers et électriciens basés à Longueuil-Sainte-Marie, au service des particuliers et professionnels de l'Oise depuis plusieurs années.
+        </div>
+        <p class="text-white/60 text-sm leading-relaxed max-w-md mb-6">
+          Principales communes couvertes : Compiègne, Creil, Senlis, Beauvais, Chantilly, Noyon, Clermont, Méru, Pont-Sainte-Maxence, Longueil-Sainte-Marie.
         </p>
-        <div class="flex items-center gap-3">
-          <a href="#" aria-label="Facebook" class="w-8 h-8 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
-            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M18.77,7.46H14.5v-1.9c0-.9.6-1.1,1-1.1h3V.5h-4.33C10.24.5,9.5,3.44,9.5,5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4Z"/>
-            </svg>
+        <div class="flex flex-wrap gap-2">
+          <a href="#" aria-label="Facebook" title="Facebook" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
           </a>
-          <a href="#" aria-label="Instagram" class="w-8 h-8 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
-            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-            </svg>
+          <a href="#" aria-label="Instagram" title="Instagram" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
           </a>
-          <a href="#" aria-label="TikTok" class="w-8 h-8 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
-            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.15a8.27 8.27 0 004.84 1.56V7.26a4.85 4.85 0 01-1.07-.57z"/>
-            </svg>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
           </a>
-          <a href="#" aria-label="LinkedIn" class="w-8 h-8 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
-            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-            </svg>
+          <a href="#" aria-label="YouTube" title="YouTube" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
           </a>
-          <a href="#" aria-label="YouTube" class="w-8 h-8 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
-            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
-            </svg>
+          <a href="#" aria-label="TikTok" title="TikTok" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M19.321 5.562a5.122 5.122 0 0 1-3.414-1.267 5.121 5.121 0 0 1-1.537-2.898h-3.243v13.672a2.737 2.737 0 0 1-2.735 2.736 2.737 2.737 0 0 1-2.736-2.736 2.737 2.737 0 0 1 2.736-2.735c.284 0 .558.044.816.124v-3.298a5.998 5.998 0 0 0-.816-.057 6.034 6.034 0 0 0-6.033 6.033 6.034 6.034 0 0 0 6.033 6.033 6.034 6.034 0 0 0 6.033-6.033V9.146a8.347 8.347 0 0 0 4.896 1.576V7.48a4.87 4.87 0 0 1-.004-1.918z"/></svg>
+          </a>
+          <a href="#" aria-label="X" title="X (Twitter)" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://wa.me/33761183322" aria-label="WhatsApp" title="WhatsApp" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          </a>
+          <a href="#" aria-label="Google Business" title="Google Business" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12.24 10.285V14.4h6.806c-.275 1.765-2.056 5.174-6.806 5.174-4.095 0-7.439-3.389-7.439-7.574s3.345-7.574 7.439-7.574c2.33 0 3.891.989 4.785 1.849l3.254-3.138C18.189 1.186 15.479 0 12.24 0 5.48 0 0 5.48 0 12.24s5.48 12.24 12.24 12.24c7.065 0 11.76-4.965 11.76-11.955 0-.8-.085-1.42-.19-2.04z"/></svg>
           </a>
         </div>
       </div>
 
-      <!-- Col 2: Navigation -->
       <div>
-        <h4 class="font-semibold text-white text-sm tracking-wider uppercase mb-5">Navigation</h4>
-        <ul class="space-y-2.5">
-          <li><a href="index.html" class="text-primary-200 hover:text-accent-400 text-sm transition-colors">Accueil</a></li>
-          <li><a href="plomberie.html" class="text-primary-200 hover:text-accent-400 text-sm transition-colors">Plomberie</a></li>
-          <li><a href="electricite.html" class="text-primary-200 hover:text-accent-400 text-sm transition-colors">Électricité</a></li>
-          <li><a href="chauffage.html" class="text-accent-400 font-medium text-sm transition-colors">Chauffage</a></li>
-          <li><a href="a-propos.html" class="text-primary-200 hover:text-accent-400 text-sm transition-colors">À propos</a></li>
-          <li><a href="contact.html" class="text-primary-200 hover:text-accent-400 text-sm transition-colors">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 3: Contact -->
-      <div>
-        <h4 class="font-semibold text-white text-sm tracking-wider uppercase mb-5">Contact</h4>
-        <ul class="space-y-3">
-          <li>
-            <a href="tel:0761183322" class="flex items-start gap-2.5 group">
-              <svg class="w-4 h-4 text-accent-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-              </svg>
-              <span class="text-primary-200 group-hover:text-accent-400 text-sm transition-colors">07 61 18 33 22</span>
-            </a>
+        <h4 class="font-heading font-semibold text-sm uppercase tracking-widest mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-white/70">
+          <li class="flex items-start gap-2">
+            <i data-lucide="map-pin" class="w-4 h-4 text-brand-500 mt-0.5"></i>
+            <span>Longueil-Sainte-Marie, 60126<br />Oise · Hauts-de-France</span>
           </li>
-          <li>
-            <a href="mailto:testebudget@gmail.com" class="flex items-start gap-2.5 group">
-              <svg class="w-4 h-4 text-accent-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
-              <span class="text-primary-200 group-hover:text-accent-400 text-sm transition-colors break-all">testebudget@gmail.com</span>
-            </a>
+          <li class="flex items-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4 text-brand-500"></i>
+            <a href="tel:0761183322" class="hover:text-white">07 61 18 33 22</a>
           </li>
-          <li>
-            <div class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 text-accent-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-              </svg>
-              <span class="text-primary-200 text-sm">Longueuil-Sainte-Marie<br />60126 Oise, France</span>
-            </div>
+          <li class="flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-brand-500"></i>
+            <a href="mailto:contact@depannage60.fr" class="hover:text-white break-all">contact@depannage60.fr</a>
           </li>
         </ul>
       </div>
 
-      <!-- Col 4: Horaires -->
       <div>
-        <h4 class="font-semibold text-white text-sm tracking-wider uppercase mb-5">Horaires</h4>
-        <ul class="space-y-2">
-          <li class="flex justify-between text-sm">
-            <span class="text-primary-300">Lundi – Vendredi</span>
-            <span class="text-white font-medium">7h – 20h</span>
-          </li>
-          <li class="flex justify-between text-sm">
-            <span class="text-primary-300">Samedi</span>
-            <span class="text-white font-medium">8h – 18h</span>
-          </li>
-          <li class="flex justify-between text-sm">
-            <span class="text-primary-300">Dim. &amp; Urgences</span>
-            <span class="text-accent-400 font-medium">Sur appel</span>
-          </li>
+        <h4 class="font-heading font-semibold text-sm uppercase tracking-widest mb-4">Nos services</h4>
+        <ul class="space-y-2.5 text-sm text-white/70">
+          <li><a href="electricite.html" class="hover:text-brand-500">Électricité</a></li>
+          <li><a href="chauffage.html" class="hover:text-brand-500">Chauffage</a></li>
+          <li><a href="plomberie.html" class="hover:text-brand-500">Plomberie</a></li>
+          <li><a href="chauffage.html#climatisation" class="hover:text-brand-500">Climatisation</a></li>
+          <li><a href="a-propos.html" class="hover:text-brand-500">À propos</a></li>
+          <li><a href="contact.html" class="hover:text-brand-500">Contact</a></li>
         </ul>
-        <div class="mt-6 space-y-2">
-          <div class="flex items-center gap-2 bg-white/10 rounded-xl px-3 py-2">
-            <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-            </svg>
-            <span class="text-white/80 text-xs">Assurance Décennale</span>
-          </div>
-          <div class="flex items-center gap-2 bg-white/10 rounded-xl px-3 py-2">
-            <svg class="w-4 h-4 text-accent-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
-            </svg>
-            <span class="text-white/80 text-xs">Devis gratuit sans engagement</span>
-          </div>
-        </div>
       </div>
     </div>
-  </div>
 
-  <!-- Bottom bar -->
-  <div class="border-t border-primary-700">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-      <p class="text-primary-300 text-xs">
-        &copy; 2025 Dépannage 60 — Tous droits réservés. Longueuil-Sainte-Marie (60126), Oise.
-      </p>
-      <a href="mentions-legales.html" class="text-primary-300 hover:text-accent-400 text-xs transition-colors">
-        Mentions légales
-      </a>
+    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-white/40 text-xs">© 2025 Dépannage 60 — Tous droits réservés.</p>
+      <a href="mentions-legales.html" class="text-white/40 hover:text-white text-xs">Mentions légales</a>
     </div>
   </div>
 </footer>
 
-<!-- JAVASCRIPT -->
+<!-- FLOATING MOBILE CTA -->
+<div id="floating-cta" class="fixed bottom-6 right-6 z-50 lg:hidden opacity-0 translate-y-4 transition-all duration-500">
+  <a href="tel:0761183322" class="flex items-center justify-center w-14 h-14 bg-brand-600 text-white rounded-full float-cta">
+    <i data-lucide="phone" class="w-6 h-6"></i>
+  </a>
+</div>
+
 <script>
-  // Navbar scroll effect
+  if (typeof lucide !== 'undefined') lucide.createIcons();
+
   const navbar = document.getElementById('navbar');
   window.addEventListener('scroll', function () {
-    if (window.scrollY > 60) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
-    }
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
   });
 
-  // Mobile menu toggle
-  const burgerBtn  = document.getElementById('burger-btn');
+  const burgerBtn = document.getElementById('burger-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   const burgerIcon = document.getElementById('burger-icon');
-  const closeIcon  = document.getElementById('close-icon');
-
+  const closeIcon = document.getElementById('close-icon');
   burgerBtn.addEventListener('click', function () {
     const isOpen = !mobileMenu.classList.contains('hidden');
-    if (isOpen) {
-      mobileMenu.classList.add('hidden');
-      burgerIcon.classList.remove('hidden');
-      closeIcon.classList.add('hidden');
-    } else {
-      mobileMenu.classList.remove('hidden');
-      burgerIcon.classList.add('hidden');
-      closeIcon.classList.remove('hidden');
-    }
+    mobileMenu.classList.toggle('hidden');
+    if (isOpen) { burgerIcon.classList.remove('hidden'); closeIcon.classList.add('hidden'); }
+    else { burgerIcon.classList.add('hidden'); closeIcon.classList.remove('hidden'); }
   });
 
-  // Mobile services sub-menu
-  const mobileServicesBtn     = document.getElementById('mobile-services-btn');
-  const mobileServicesMenu    = document.getElementById('mobile-services-menu');
-  const mobileServicesChevron = document.getElementById('mobile-services-chevron');
-
-  mobileServicesBtn.addEventListener('click', function () {
-    const isOpen = !mobileServicesMenu.classList.contains('hidden');
-    if (isOpen) {
-      mobileServicesMenu.classList.add('hidden');
-      mobileServicesChevron.style.transform = 'rotate(0deg)';
-    } else {
-      mobileServicesMenu.classList.remove('hidden');
-      mobileServicesChevron.style.transform = 'rotate(180deg)';
-    }
+  const ms = document.getElementById('mobile-services-btn');
+  const msMenu = document.getElementById('mobile-services-menu');
+  const msChev = document.getElementById('mobile-services-chevron');
+  if (ms) ms.addEventListener('click', function () {
+    msMenu.classList.toggle('hidden');
+    msChev.style.transform = msMenu.classList.contains('hidden') ? '' : 'rotate(180deg)';
   });
 
-  // FAQ accordion
-  document.querySelectorAll('.faq-btn').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      const item   = btn.closest('.faq-item');
-      const answer = item.querySelector('.faq-answer');
-      const isOpen = item.classList.contains('open');
-
-      // Close all
-      document.querySelectorAll('.faq-item').forEach(function (i) {
-        i.classList.remove('open');
-        i.querySelector('.faq-answer').classList.remove('open');
-      });
-
-      // Open clicked if it was closed
-      if (!isOpen) {
-        item.classList.add('open');
-        answer.classList.add('open');
-      }
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function (el) { io.observe(el); });
+
+  const fcta = document.getElementById('floating-cta');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 500) {
+      fcta.style.opacity = '1';
+      fcta.style.transform = 'translateY(0)';
+    } else {
+      fcta.style.opacity = '0';
+      fcta.style.transform = 'translateY(16px)';
+    }
   });
 </script>
 

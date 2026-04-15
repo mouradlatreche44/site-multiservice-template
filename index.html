@@ -3,881 +3,850 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dépannage 60 — Plomberie & Électricité dans l'Oise (60)</title>
-  <meta name="description" content="Dépannage 60 : plomberie, électricité et chauffage à Longueuil-Sainte-Marie (60126) et dans tout l'Oise. Intervention rapide, devis gratuit, 7j/7." />
-  <meta name="keywords" content="plombier Oise, électricien Oise, dépannage plomberie, chauffage, Longueuil-Sainte-Marie, Compiègne, Creil, Senlis, Beauvais" />
+  <title>Dépannage 60 — Plomberie, Électricité, Chauffage, Climatisation dans l'Oise</title>
+  <meta name="description" content="Dépannage 60 : artisans multi-services 24h/24 et 7j/7 dans l'Oise (60). Électricité, chauffage, plomberie, climatisation. Intervention rapide, devis gratuit et transparent." />
+  <meta name="keywords" content="dépannage Oise, plombier 60, électricien Oise, chauffage Oise, climatisation, Compiègne, Creil, Senlis, Beauvais" />
   <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Dépannage 60 — Artisans multi-services dans l'Oise" />
+  <meta property="og:description" content="Intervention 24h/24, 7j/7 dans l'Oise. Électricité, chauffage, plomberie, climatisation. Devis gratuit." />
+  <meta property="og:type" content="website" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide icons (premium icon set) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            heading: ['Kanit', 'sans-serif'],
-            body: ['Plus Jakarta Sans', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
           },
           colors: {
-            primary: { 50:'#eff6ff', 100:'#dbeafe', 200:'#bfdbfe', 300:'#93c5fd', 400:'#60a5fa', 500:'#3b82f6', 600:'#1e3a5f', 700:'#162d4a', 800:'#0f1f33', 900:'#0a1628' },
-            accent:  { 50:'#fff7ed', 100:'#ffedd5', 200:'#fed7aa', 300:'#fdba74', 400:'#fb923c', 500:'#f97316', 600:'#ea580c', 700:'#c2410c' },
-            dark:    '#0f172a',
-          }
-        }
-      }
-    }
+            brand: {
+              50:  '#fef2f2',
+              100: '#fee2e2',
+              200: '#fecaca',
+              300: '#fca5a5',
+              400: '#f87171',
+              500: '#ef4444',
+              600: '#dc2626',
+              700: '#b91c1c',
+              800: '#991b1b',
+              900: '#7f1d1d',
+            },
+            ink: {
+              50:  '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+            },
+          },
+        },
+      },
+    };
   </script>
+
   <style>
-    * { margin:0; padding:0; box-sizing:border-box; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #ffffff; color: #1e293b; overflow-x: hidden; }
-    h1, h2, h3, h4 { font-family: 'Kanit', sans-serif; }
-    ::selection { background: #f97316; color: white; }
+    body { font-family: 'Inter', sans-serif; background: #ffffff; color: #0f172a; overflow-x: hidden; line-height: 1.6; }
+    h1, h2, h3, h4, h5 { font-family: 'Outfit', sans-serif; letter-spacing: -0.02em; }
+    ::selection { background: #dc2626; color: white; }
 
     /* ── Navbar ── */
-    #navbar { transition: all 0.4s cubic-bezier(0.4,0,0.2,1); }
-    #navbar.scrolled { background: rgba(255,255,255,0.97); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.08); }
-    #navbar.scrolled .nav-logo { color: #0f172a; }
-    #navbar.scrolled .nav-logo span { color: #f97316; }
-    #navbar.scrolled .nav-link { color: #334155; }
-    #navbar.scrolled .nav-link:hover { color: #f97316; }
-    #navbar:not(.scrolled) .nav-logo { color: white; }
-    #navbar:not(.scrolled) .nav-logo span { color: #fb923c; }
-    #navbar:not(.scrolled) .nav-link { color: rgba(255,255,255,0.85); }
-    #navbar:not(.scrolled) .nav-link:hover { color: white; }
-    .dropdown:hover .dropdown-menu { opacity:1; transform:translateY(0); pointer-events:auto; }
-    .dropdown-menu { opacity:0; transform:translateY(8px); pointer-events:none; transition: all 0.25s ease; }
+    #navbar { transition: all 0.35s cubic-bezier(0.4,0,0.2,1); }
+    #navbar.scrolled { background: rgba(255,255,255,0.98); backdrop-filter: blur(14px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+    .nav-link { position: relative; font-weight: 500; color: #334155; transition: color 0.2s ease; font-size: 14px; }
+    .nav-link::after { content:''; position:absolute; bottom:-6px; left:0; width:0; height:2px; background:#dc2626; transition: width 0.3s ease; }
+    .nav-link:hover { color: #dc2626; }
+    .nav-link:hover::after { width: 100%; }
+
+    /* ── Section label ── */
+    .section-label { display: inline-flex; align-items: center; gap: 8px; color: #dc2626; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 16px; }
+    .section-label::before { content:''; display:inline-block; width: 24px; height: 1px; background: #dc2626; }
+
+    /* ── Buttons ── */
+    .btn-primary { display:inline-flex; align-items:center; justify-content:center; gap: 8px; background:#dc2626; color:white; padding: 13px 28px; border-radius: 999px; font-weight:600; font-size:14px; letter-spacing: 0.04em; text-transform: uppercase; transition: all 0.25s cubic-bezier(0.4,0,0.2,1); box-shadow: 0 6px 20px -6px rgba(220,38,38,0.5); }
+    .btn-primary:hover { background:#b91c1c; transform: translateY(-1px); box-shadow: 0 10px 28px -6px rgba(220,38,38,0.6); }
+    .btn-outline-light { display:inline-flex; align-items:center; justify-content:center; gap: 8px; background:transparent; color:white; padding: 12px 28px; border-radius: 999px; font-weight:600; font-size:14px; letter-spacing: 0.04em; text-transform: uppercase; border: 1.5px solid rgba(255,255,255,0.4); transition: all 0.25s ease; }
+    .btn-outline-light:hover { background: white; color: #111827; border-color: white; }
+    .btn-ghost { display:inline-flex; align-items:center; gap: 8px; color:#dc2626; font-weight:600; font-size:13px; letter-spacing: 0.1em; text-transform: uppercase; transition: gap 0.25s ease; }
+    .btn-ghost:hover { gap: 14px; }
 
     /* ── Scroll animations ── */
-    .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
     .reveal.visible { opacity: 1; transform: translateY(0); }
-    .reveal-left { opacity: 0; transform: translateX(-60px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
     .reveal-left.visible { opacity: 1; transform: translateX(0); }
-    .reveal-right { opacity: 0; transform: translateX(60px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
     .reveal-right.visible { opacity: 1; transform: translateX(0); }
-    .reveal-scale { opacity: 0; transform: scale(0.85); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16,1,0.3,1); }
-    .reveal-scale.visible { opacity: 1; transform: scale(1); }
-    .stagger-1 { transition-delay: 0.1s; }
-    .stagger-2 { transition-delay: 0.2s; }
-    .stagger-3 { transition-delay: 0.3s; }
-    .stagger-4 { transition-delay: 0.4s; }
+    .stagger-1 { transition-delay: .08s; }
+    .stagger-2 { transition-delay: .16s; }
+    .stagger-3 { transition-delay: .24s; }
+    .stagger-4 { transition-delay: .32s; }
 
-    /* ── Marquee infinite scroll ── */
+    /* ── Service card ── */
+    .service-card { background:white; border-radius: 16px; overflow:hidden; transition: all 0.4s cubic-bezier(0.23,1,0.32,1); border: 1px solid #f1f5f9; }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -20px rgba(15,23,42,0.18); border-color: #fecaca; }
+    .service-card .service-img { transition: transform 0.6s cubic-bezier(0.23,1,0.32,1); }
+    .service-card:hover .service-img { transform: scale(1.06); }
+
+    /* ── Marquee red banner ── */
     @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
     .marquee-track { display: flex; width: max-content; animation: marquee 30s linear infinite; }
     .marquee-track:hover { animation-play-state: paused; }
-    @keyframes marquee-reverse { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
-    .marquee-reverse { animation: marquee-reverse 25s linear infinite; }
-    .marquee-reverse:hover { animation-play-state: paused; }
 
-    /* ── Service cards ── */
-    .service-card { transition: all 0.5s cubic-bezier(0.23,1,0.32,1); }
-    .service-card:hover { transform: translateY(-12px); box-shadow: 0 25px 60px rgba(0,0,0,0.12); }
-    .service-card:hover .service-icon { transform: scale(1.1) rotate(-5deg); }
-    .service-icon { transition: transform 0.4s cubic-bezier(0.23,1,0.32,1); }
+    /* ── Brands marquee ── */
+    @keyframes brandsMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .brands-track { display: flex; width: max-content; animation: brandsMarquee 40s linear infinite; align-items: center; }
+    .brands-track:hover { animation-play-state: paused; }
+    .brand-logo { filter: grayscale(100%) opacity(0.6); transition: filter 0.3s ease, transform 0.3s ease; display: flex; align-items: center; justify-content: center; height: 72px; min-width: 180px; padding: 0 36px; }
+    .brand-logo:hover { filter: grayscale(0%) opacity(1); transform: scale(1.05); }
+    .brand-logo img { max-height: 44px; max-width: 140px; width: auto; height: auto; object-fit: contain; }
+    .brands-fade { pointer-events: none; position: absolute; top: 0; bottom: 0; width: 120px; z-index: 2; }
+    .brands-fade.left { left: 0; background: linear-gradient(90deg, #ffffff 0%, rgba(255,255,255,0) 100%); }
+    .brands-fade.right { right: 0; background: linear-gradient(270deg, #ffffff 0%, rgba(255,255,255,0) 100%); }
 
-    /* ── Review cards ── */
-    .review-card { transition: all 0.4s ease; }
-    .review-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
-
-    /* ── Counter animation ── */
+    /* ── Counter ── */
     .counter { display: inline-block; }
 
-    /* ── FAQ accordion ── */
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.5s cubic-bezier(0.4,0,0.2,1), padding 0.3s ease; }
-    .faq-answer.open { max-height: 300px; }
-    .faq-chevron { transition: transform 0.3s ease; }
-    .faq-chevron.open { transform: rotate(180deg); }
+    /* ── Process cards ── */
+    .process-card { background:white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px 24px; transition: all 0.3s ease; position: relative; }
+    .process-card:hover { border-color: #dc2626; box-shadow: 0 20px 40px -20px rgba(220,38,38,0.25); transform: translateY(-4px); }
+    .process-badge { position:absolute; top:-14px; right: 20px; background:#dc2626; color:white; font-family:'Outfit',sans-serif; font-weight:600; font-size:12px; letter-spacing:0.1em; padding: 4px 10px; border-radius: 4px; }
+
+    /* ── Review card ── */
+    .review-card { background:white; border:1px solid #e2e8f0; border-radius: 12px; padding: 22px; transition: all 0.3s ease; }
+    .review-card:hover { border-color: #cbd5e1; box-shadow: 0 12px 30px -10px rgba(15,23,42,0.1); }
+
+    /* ── Form ── */
+    .form-field { width:100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); color: white; padding: 12px 16px; border-radius: 8px; font-size: 14px; transition: all 0.25s ease; font-family: 'Inter', sans-serif; }
+    .form-field::placeholder { color: rgba(255,255,255,0.5); }
+    .form-field:focus { outline: none; border-color: #dc2626; background: rgba(255,255,255,0.09); }
 
     /* ── Floating CTA ── */
-    .float-cta { animation: floatPulse 3s ease-in-out infinite; }
-    @keyframes floatPulse {
-      0%, 100% { box-shadow: 0 8px 30px rgba(249,115,22,0.4); }
-      50% { box-shadow: 0 8px 50px rgba(249,115,22,0.6); }
+    .float-cta { animation: pulseRing 2.4s ease-in-out infinite; }
+    @keyframes pulseRing {
+      0%, 100% { box-shadow: 0 6px 24px rgba(220,38,38,0.45), 0 0 0 0 rgba(220,38,38,0.45); }
+      50% { box-shadow: 0 6px 24px rgba(220,38,38,0.55), 0 0 0 12px rgba(220,38,38,0); }
     }
 
-    /* ── Gradient text ── */
-    .gradient-text { background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #dc2626 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-
-    /* ── Before/After slider ── */
-    .ba-slider { position:relative; overflow:hidden; cursor:col-resize; user-select:none; touch-action:none; }
-    .ba-before, .ba-after { position:absolute; top:0; left:0; width:100%; height:100%; }
-    .ba-before { z-index:1; overflow:hidden; width:50%; }
-    .ba-before img, .ba-after img { display:block; width:100%; height:100%; object-fit:cover; position:absolute; top:0; left:0; }
-    .ba-before img { min-width: 200%; max-width: none; }
-    .ba-handle { position:absolute; top:0; left:50%; transform:translateX(-50%); width:3px; height:100%; background:white; z-index:3; box-shadow:0 0 15px rgba(0,0,0,0.3); }
-    .ba-handle-circle { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:48px; height:48px; border-radius:50%; background:white; box-shadow:0 4px 20px rgba(0,0,0,0.25); display:flex; align-items:center; justify-content:center; z-index:4; }
-
-    /* ── Stats section ── */
-    .stats-bg { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+    /* ── Dropdown ── */
+    .dropdown:hover .dropdown-menu { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .dropdown-menu { opacity: 0; transform: translateY(8px); pointer-events: none; transition: all 0.2s ease; }
 
     /* ── Scrollbar ── */
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
-    /* ── Mobile menu ── */
-    #mobile-menu { background: white; }
+    /* ── Hero overlay ── */
+    .hero-overlay { background: linear-gradient(180deg, rgba(15,23,42,0.55) 0%, rgba(15,23,42,0.75) 100%); }
+
+    /* ── Stat number ── */
+    .stat-number { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(2.25rem, 4.5vw, 3.5rem); line-height: 1; letter-spacing: -0.03em; color: white; }
+
+    /* ── Map placeholder ── */
+    .map-container { position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15,23,42,0.25); background: #e2e8f0; }
+    .map-container iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+    /* ── Before/After slider ── */
+    .ba-slider { position: relative; overflow: hidden; cursor: col-resize; user-select: none; touch-action: none; border-radius: 16px; box-shadow: 0 30px 60px -30px rgba(15,23,42,0.35); }
+    .ba-before, .ba-after { position: absolute; inset: 0; }
+    .ba-before img, .ba-after img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ba-before { z-index: 1; clip-path: inset(0 50% 0 0); -webkit-clip-path: inset(0 50% 0 0); }
+    .ba-handle { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 3px; height: 100%; background: white; z-index: 3; box-shadow: 0 0 14px rgba(0,0,0,0.35); pointer-events: none; }
+    .ba-handle-circle { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 48px; height: 48px; border-radius: 50%; background: white; box-shadow: 0 6px 18px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; z-index: 4; color: #dc2626; }
+    .ba-label { position: absolute; top: 16px; padding: 5px 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; border-radius: 999px; z-index: 5; backdrop-filter: blur(6px); }
+    .ba-label.before { left: 16px; background: rgba(15,23,42,0.65); color: white; }
+    .ba-label.after { right: 16px; background: rgba(220,38,38,0.9); color: white; }
+
+    /* ── Topbar ── */
+    .topbar { background: #0f172a; color: #cbd5e1; font-size: 12px; letter-spacing: 0.08em; }
   </style>
 </head>
 <body>
 
 <!-- ═══════════════════════════════════════════════════════════
+     TOPBAR
+════════════════════════════════════════════════════════════ -->
+<div class="topbar hidden md:block">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-center h-9 text-center">
+    <span class="uppercase tracking-widest text-xs">Artisans multi-services 24h/24 · 7j/7 dans l'Oise (60)</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
      NAVBAR
 ════════════════════════════════════════════════════════════ -->
-<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-transparent">
+<nav id="navbar" class="sticky top-0 left-0 right-0 z-50 bg-white border-b border-ink-100">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-20">
       <!-- Logo -->
-      <a href="index.html" class="flex items-center gap-2">
-        <div class="w-10 h-10 bg-accent-500 rounded-xl flex items-center justify-center">
-          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        </div>
-        <div>
-          <div class="nav-logo font-heading font-bold text-xl leading-tight">Dépannage <span>60</span></div>
+      <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
+        <svg viewBox="0 0 48 48" class="w-11 h-11 drop-shadow-md" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60">
+          <defs>
+            <linearGradient id="logoGradNav" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ef4444"/>
+              <stop offset="100%" stop-color="#b91c1c"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#logoGradNav)"/>
+          <rect x="2.5" y="2.5" width="43" height="43" rx="11.5" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <!-- House silhouette -->
+          <path d="M24 11 L11 21 L11 37 H37 V21 Z" fill="white" stroke="#0f172a" stroke-width="0.8" stroke-linejoin="round"/>
+          <!-- Wrench crossed (dark) -->
+          <g transform="translate(24 27) rotate(45)" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" fill="none">
+            <path d="M-6 0 L6 0"/>
+            <circle cx="-6.5" cy="0" r="1.8" fill="#0f172a"/>
+            <path d="M6 -1.4 L8 -1.4 L8 1.4 L6 1.4" fill="#0f172a" stroke="none"/>
+          </g>
+          <!-- Lightning bolt red -->
+          <path d="M26 15 L17 26 H22 L20 33 L29 22 H24 L26 15 Z" fill="#dc2626" stroke="white" stroke-width="0.6" stroke-linejoin="round"/>
+          <!-- 60 badge -->
+          <circle cx="38" cy="38" r="7" fill="white" stroke="#dc2626" stroke-width="1"/>
+          <text x="38" y="40.6" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="8" fill="#dc2626" letter-spacing="-0.3">60</text>
+        </svg>
+        <div class="leading-tight">
+          <div class="font-heading font-bold text-[15px] sm:text-base text-ink-900 tracking-tight uppercase">Dépannage <span class="text-brand-600">60</span></div>
+          <div class="hidden sm:block text-[10px] text-ink-500 tracking-[0.18em] uppercase font-medium">Artisans multi-services</div>
         </div>
       </a>
 
       <!-- Desktop nav -->
-      <div class="hidden lg:flex items-center gap-8">
-        <a href="index.html" class="nav-link font-medium text-sm tracking-wide hover:text-accent-500 transition-colors">Accueil</a>
+      <div class="hidden lg:flex items-center gap-10">
         <div class="relative dropdown">
-          <button class="nav-link font-medium text-sm tracking-wide hover:text-accent-500 transition-colors flex items-center gap-1">
+          <button class="nav-link flex items-center gap-1.5">
             Services
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
           </button>
-          <div class="dropdown-menu absolute top-full left-0 mt-2 w-56 bg-white rounded-2xl shadow-2xl border border-gray-100 p-2 z-50">
-            <a href="plomberie.html" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-orange-50 transition-colors text-gray-700 text-sm font-medium">
-              <span class="text-lg">🔧</span> Plomberie
+          <div class="dropdown-menu absolute top-full left-1/2 -translate-x-1/2 mt-3 w-60 bg-white rounded-xl shadow-2xl border border-ink-100 p-2 z-50">
+            <a href="plomberie.html" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="droplets" class="w-4 h-4 text-brand-600"></i> Plomberie
             </a>
-            <a href="electricite.html" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-orange-50 transition-colors text-gray-700 text-sm font-medium">
-              <span class="text-lg">⚡</span> Électricité
+            <a href="electricite.html" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="zap" class="w-4 h-4 text-brand-600"></i> Électricité
             </a>
-            <a href="chauffage.html" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-orange-50 transition-colors text-gray-700 text-sm font-medium">
-              <span class="text-lg">🔥</span> Chauffage
+            <a href="chauffage.html" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="flame" class="w-4 h-4 text-brand-600"></i> Chauffage
+            </a>
+            <a href="chauffage.html#climatisation" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-brand-50 transition-colors text-ink-700 text-sm font-medium">
+              <i data-lucide="snowflake" class="w-4 h-4 text-brand-600"></i> Climatisation
             </a>
           </div>
         </div>
-        <a href="a-propos.html" class="nav-link font-medium text-sm tracking-wide hover:text-accent-500 transition-colors">À propos</a>
-        <a href="contact.html" class="nav-link font-medium text-sm tracking-wide hover:text-accent-500 transition-colors">Contact</a>
+        <a href="a-propos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </div>
 
-      <!-- CTA phone -->
-      <a href="tel:0761183322" class="hidden lg:flex items-center gap-2 bg-accent-500 hover:bg-accent-600 text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all hover:scale-105 shadow-lg shadow-orange-500/25">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-        07 61 18 33 22
-      </a>
+      <!-- Right CTA -->
+      <div class="flex items-center gap-3">
+        <a href="tel:0761183322" class="hidden sm:inline-flex btn-primary">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          07 61 18 33 22
+        </a>
 
-      <!-- Mobile burger -->
-      <button id="burger-btn" class="lg:hidden p-2 rounded-xl" aria-label="Menu">
-        <svg id="burger-icon" class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        <svg id="close-icon" class="w-7 h-7 text-gray-800 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-      </button>
+        <!-- Mobile burger -->
+        <button id="burger-btn" class="lg:hidden p-2 rounded-lg text-ink-800" aria-label="Menu">
+          <i id="burger-icon" data-lucide="menu" class="w-7 h-7"></i>
+          <i id="close-icon" data-lucide="x" class="w-7 h-7 hidden"></i>
+        </button>
+      </div>
     </div>
   </div>
 
   <!-- Mobile menu -->
-  <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-100 shadow-xl">
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-ink-100">
     <div class="px-4 py-4 space-y-1">
-      <a href="index.html" class="block px-4 py-3 rounded-xl text-accent-500 font-semibold text-sm bg-orange-50">Accueil</a>
-      <button id="mobile-services-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 font-medium text-sm">
+      <a href="index.html" class="block px-4 py-3 rounded-lg text-brand-600 font-semibold text-sm bg-brand-50">Accueil</a>
+      <button id="mobile-services-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">
         Services
-        <svg id="mobile-services-chevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        <i id="mobile-services-chevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform"></i>
       </button>
       <div id="mobile-services-menu" class="hidden pl-4 space-y-1">
-        <a href="plomberie.html" class="block px-4 py-2.5 rounded-xl text-gray-600 hover:bg-orange-50 text-sm">🔧 Plomberie</a>
-        <a href="electricite.html" class="block px-4 py-2.5 rounded-xl text-gray-600 hover:bg-orange-50 text-sm">⚡ Électricité</a>
-        <a href="chauffage.html" class="block px-4 py-2.5 rounded-xl text-gray-600 hover:bg-orange-50 text-sm">🔥 Chauffage</a>
+        <a href="plomberie.html" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="droplets" class="w-4 h-4 text-brand-600"></i> Plomberie</a>
+        <a href="electricite.html" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="zap" class="w-4 h-4 text-brand-600"></i> Électricité</a>
+        <a href="chauffage.html" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="flame" class="w-4 h-4 text-brand-600"></i> Chauffage</a>
+        <a href="chauffage.html#climatisation" class="flex items-center gap-2 px-4 py-2.5 rounded-lg text-ink-600 hover:bg-brand-50 text-sm"><i data-lucide="snowflake" class="w-4 h-4 text-brand-600"></i> Climatisation</a>
       </div>
-      <a href="a-propos.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 font-medium text-sm">À propos</a>
-      <a href="contact.html" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gray-50 font-medium text-sm">Contact</a>
-      <a href="tel:0761183322" class="block text-center mt-3 bg-accent-500 text-white px-4 py-3 rounded-xl font-semibold text-sm">
-        📞 07 61 18 33 22
+      <a href="a-propos.html" class="block px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">À propos</a>
+      <a href="contact.html" class="block px-4 py-3 rounded-lg text-ink-700 hover:bg-ink-50 font-medium text-sm">Contact</a>
+      <a href="tel:0761183322" class="block text-center mt-3 btn-primary w-full">
+        07 61 18 33 22
       </a>
     </div>
   </div>
 </nav>
 
 <!-- ═══════════════════════════════════════════════════════════
-     HERO
+     HERO — Photo background, centered text
 ════════════════════════════════════════════════════════════ -->
-<section id="hero" class="relative min-h-[85vh] lg:min-h-screen flex items-center overflow-hidden">
-  <!-- Background image -->
+<section class="relative min-h-[78vh] flex items-center justify-center overflow-hidden">
   <div class="absolute inset-0">
-    <img src="assets/img/hero-camionnette.jpeg" alt="Camionnette Dépannage 60" class="w-full h-full object-cover object-[center_30%] lg:object-center" />
-    <div class="absolute inset-0 bg-gradient-to-r from-[#0f172a]/90 via-[#0f172a]/70 to-[#0f172a]/40"></div>
+    <img src="assets/img/hero-camionnette.jpeg" alt="Artisan Dépannage 60 au travail" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 hero-overlay"></div>
   </div>
 
-  <!-- Floating particles -->
-  <div class="absolute inset-0 overflow-hidden pointer-events-none">
-    <div class="absolute top-20 left-10 w-2 h-2 bg-orange-400/30 rounded-full animate-pulse"></div>
-    <div class="absolute top-40 right-20 w-3 h-3 bg-orange-400/20 rounded-full animate-pulse" style="animation-delay:1s"></div>
-    <div class="absolute bottom-40 left-1/4 w-2 h-2 bg-blue-400/20 rounded-full animate-pulse" style="animation-delay:2s"></div>
-  </div>
-
-  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-0">
-    <div class="max-w-2xl">
-      <!-- Badge -->
-      <div class="reveal inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 text-white px-4 py-2 rounded-full text-sm font-medium mb-8">
-        <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-        Disponible 7j/7 — Intervention rapide dans l'Oise (60)
-      </div>
-
-      <!-- Title -->
-      <h1 class="reveal stagger-1 font-heading font-900 text-4xl sm:text-5xl lg:text-7xl text-white leading-[1.05] mb-6">
-        Votre panne,<br>
-        <span class="gradient-text" style="-webkit-text-fill-color:transparent; background:linear-gradient(135deg,#fb923c,#f97316,#ea580c); -webkit-background-clip:text; background-clip:text;">notre urgence.</span>
-      </h1>
-
-      <!-- Subtitle -->
-      <p class="reveal stagger-2 text-white/70 text-lg lg:text-xl leading-relaxed mb-10 max-w-lg">
-        Plomberie · Électricité · Chauffage — Intervention en <strong class="text-white">moins d'1 heure</strong> dans tout le département de l'Oise.
-      </p>
-
-      <!-- CTA buttons -->
-      <div class="reveal stagger-3 flex flex-wrap gap-4">
-        <a href="tel:0761183322" class="group inline-flex items-center gap-3 bg-accent-500 hover:bg-accent-600 text-white px-8 py-4 rounded-full font-bold text-base transition-all hover:scale-105 shadow-xl shadow-orange-500/30">
-          <svg class="w-5 h-5 group-hover:rotate-12 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-          Appeler maintenant
-        </a>
-        <a href="contact.html" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/25 px-8 py-4 rounded-full font-semibold text-base transition-all">
-          Demander un devis
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-        </a>
-      </div>
-
-      <!-- Trust badges -->
-      <div class="reveal stagger-4 flex flex-wrap gap-6 mt-12 text-white/60 text-sm">
-        <div class="flex items-center gap-2">
-          <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          Garantie Décennale
-        </div>
-        <div class="flex items-center gap-2">
-          <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          Devis Gratuit
-        </div>
-        <div class="flex items-center gap-2">
-          <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          Intervention &lt;1h
-        </div>
-      </div>
+  <div class="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+    <div class="inline-flex items-center gap-2 text-brand-300 text-xs font-semibold tracking-[0.2em] uppercase mb-4 reveal">
+      <span class="w-6 h-px bg-brand-300"></span>
+      Intervention d'urgence
     </div>
-  </div>
-
-  <!-- Scroll indicator -->
-  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden lg:flex flex-col items-center gap-2 text-white/40">
-    <span class="text-xs tracking-widest uppercase">Défiler</span>
-    <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center pt-2">
-      <div class="w-1.5 h-1.5 bg-white/60 rounded-full animate-bounce"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     SERVICES MARQUEE BANNER
-════════════════════════════════════════════════════════════ -->
-<div class="bg-accent-500 py-3 overflow-hidden">
-  <div class="marquee-track" style="animation-duration:20s">
-    <span class="flex items-center gap-8 px-4 text-white font-heading font-semibold text-sm tracking-wider uppercase whitespace-nowrap">
-      <span class="flex items-center gap-2">🔧 Dépannage Plomberie</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">⚡ Panne Électrique</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🔥 Installation Chauffage</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🚿 Rénovation Salle de Bain</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🏠 Mise aux Normes Électriques</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">💧 Recherche de Fuites</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🔌 Remplacement Tableau Électrique</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">♨️ Installation Chauffe-eau</span>
-      <span class="text-white/40">•</span>
-    </span>
-    <span class="flex items-center gap-8 px-4 text-white font-heading font-semibold text-sm tracking-wider uppercase whitespace-nowrap">
-      <span class="flex items-center gap-2">🔧 Dépannage Plomberie</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">⚡ Panne Électrique</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🔥 Installation Chauffage</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🚿 Rénovation Salle de Bain</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🏠 Mise aux Normes Électriques</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">💧 Recherche de Fuites</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">🔌 Remplacement Tableau Électrique</span>
-      <span class="text-white/40">•</span>
-      <span class="flex items-center gap-2">♨️ Installation Chauffe-eau</span>
-      <span class="text-white/40">•</span>
-    </span>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     SERVICES SECTION
-════════════════════════════════════════════════════════════ -->
-<section id="services" class="py-24 lg:py-32 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <!-- Header -->
-    <div class="text-center mb-16 reveal">
-      <span class="inline-flex items-center gap-2 bg-orange-100 text-accent-600 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
-        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"/></svg>
-        Nos services
-      </span>
-      <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-dark mb-4">
-        Nos domaines <span class="gradient-text">d'intervention</span>
-      </h2>
-      <p class="text-gray-500 text-lg max-w-2xl mx-auto">
-        De la fuite d'eau à la panne électrique, notre équipe intervient rapidement avec le matériel adapté.
-      </p>
-    </div>
-
-    <!-- Cards grid -->
-    <div class="grid md:grid-cols-3 gap-8">
-      <!-- Plomberie -->
-      <a href="plomberie.html" class="service-card reveal stagger-1 group bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm">
-        <div class="relative h-56 overflow-hidden">
-          <img src="assets/img/plomberie-installation.jpeg" alt="Plomberie" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-          <span class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md text-white px-3 py-1 rounded-full text-xs font-semibold">🔧 Plomberie</span>
-        </div>
-        <div class="p-6">
-          <h3 class="font-heading font-bold text-xl mb-2 group-hover:text-accent-500 transition-colors">Plomberie</h3>
-          <p class="text-gray-500 text-sm leading-relaxed mb-4">Fuites, canalisations bouchées, robinetterie, installation sanitaire, chauffe-eau… Intervention urgence ou rendez-vous.</p>
-          <span class="inline-flex items-center gap-1 text-accent-500 font-semibold text-sm group-hover:gap-3 transition-all">
-            En savoir plus
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <!-- Électricité -->
-      <a href="electricite.html" class="service-card reveal stagger-2 group bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm">
-        <div class="relative h-56 overflow-hidden">
-          <img src="assets/img/tableau-electrique.jpeg" alt="Électricité" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-          <span class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md text-white px-3 py-1 rounded-full text-xs font-semibold">⚡ Électricité</span>
-        </div>
-        <div class="p-6">
-          <h3 class="font-heading font-bold text-xl mb-2 group-hover:text-accent-500 transition-colors">Électricité</h3>
-          <p class="text-gray-500 text-sm leading-relaxed mb-4">Tableau électrique, mise aux normes, prises, éclairage, dépannage panne… Interventions sécurisées par des électriciens certifiés.</p>
-          <span class="inline-flex items-center gap-1 text-accent-500 font-semibold text-sm group-hover:gap-3 transition-all">
-            En savoir plus
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <!-- Chauffage -->
-      <a href="chauffage.html" class="service-card reveal stagger-3 group bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm">
-        <div class="relative h-56 overflow-hidden">
-          <img src="assets/img/chauffe-eau.jpeg" alt="Chauffage" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-          <span class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md text-white px-3 py-1 rounded-full text-xs font-semibold">🔥 Chauffage</span>
-        </div>
-        <div class="p-6">
-          <h3 class="font-heading font-bold text-xl mb-2 group-hover:text-accent-500 transition-colors">Chauffage</h3>
-          <p class="text-gray-500 text-sm leading-relaxed mb-4">Chaudière en panne, chauffe-eau à remplacer, radiateurs défaillants… Diagnostic et réparation rapides.</p>
-          <span class="inline-flex items-center gap-1 text-accent-500 font-semibold text-sm group-hover:gap-3 transition-all">
-            En savoir plus
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-          </span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     STATS COUNTER SECTION
-════════════════════════════════════════════════════════════ -->
-<section class="stats-bg py-20 lg:py-28 relative overflow-hidden">
-  <!-- Background pattern -->
-  <div class="absolute inset-0 opacity-5">
-    <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,<svg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;><g fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;><g fill=&quot;%23ffffff&quot; fill-opacity=&quot;1&quot;><path d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/></g></g></svg>');"></div>
-  </div>
-
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-      <div class="text-center reveal stagger-1">
-        <div class="font-heading font-900 text-4xl lg:text-6xl text-white mb-2">
-          <span class="counter" data-target="820000" data-suffix="" data-format="true">0</span>
-        </div>
-        <p class="text-white/60 text-sm lg:text-base">habitants desservis<br>dans l'Oise</p>
-      </div>
-      <div class="text-center reveal stagger-2">
-        <div class="font-heading font-900 text-4xl lg:text-6xl text-accent-400 mb-2">
-          &lt;<span class="counter" data-target="1" data-suffix="h">0</span>
-        </div>
-        <p class="text-white/60 text-sm lg:text-base">délai moyen<br>d'intervention</p>
-      </div>
-      <div class="text-center reveal stagger-3">
-        <div class="font-heading font-900 text-4xl lg:text-6xl text-white mb-2">
-          <span class="counter" data-target="100" data-suffix="%">0</span>
-        </div>
-        <p class="text-white/60 text-sm lg:text-base">tarif fixe<br>sans surprise</p>
-      </div>
-      <div class="text-center reveal stagger-4">
-        <div class="font-heading font-900 text-4xl lg:text-6xl text-accent-400 mb-2">
-          <span class="counter" data-target="7" data-suffix="j/7">0</span>
-        </div>
-        <p class="text-white/60 text-sm lg:text-base">disponibilité<br>urgences incluses</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     WHY CHOOSE US
-════════════════════════════════════════════════════════════ -->
-<section class="py-24 lg:py-32 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-16 reveal">
-      <span class="inline-flex items-center gap-2 bg-blue-100 text-primary-600 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
-        Nos engagements
-      </span>
-      <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-dark mb-4">
-        Pourquoi choisir <span class="gradient-text">Dépannage 60</span> ?
-      </h2>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <div class="reveal stagger-1 bg-white rounded-2xl p-8 border border-gray-100 hover:border-accent-200 hover:shadow-xl hover:shadow-orange-500/5 transition-all duration-500 group">
-        <div class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center mb-5 group-hover:bg-accent-500 group-hover:scale-110 transition-all duration-500">
-          <svg class="w-7 h-7 text-accent-500 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        </div>
-        <h3 class="font-heading font-bold text-lg mb-2">Intervention rapide</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Moins d'1h sur Compiègne, Creil, Senlis et environs.</p>
-      </div>
-
-      <div class="reveal stagger-2 bg-white rounded-2xl p-8 border border-gray-100 hover:border-accent-200 hover:shadow-xl hover:shadow-orange-500/5 transition-all duration-500 group">
-        <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-5 group-hover:bg-green-500 group-hover:scale-110 transition-all duration-500">
-          <svg class="w-7 h-7 text-green-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-        </div>
-        <h3 class="font-heading font-bold text-lg mb-2">Devis transparent</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Tarif communiqué avant toute intervention, sans surprise.</p>
-      </div>
-
-      <div class="reveal stagger-3 bg-white rounded-2xl p-8 border border-gray-100 hover:border-accent-200 hover:shadow-xl hover:shadow-orange-500/5 transition-all duration-500 group">
-        <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-5 group-hover:bg-blue-500 group-hover:scale-110 transition-all duration-500">
-          <svg class="w-7 h-7 text-blue-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-        </div>
-        <h3 class="font-heading font-bold text-lg mb-2">Artisans qualifiés</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Professionnels expérimentés, couverts par une assurance décennale.</p>
-      </div>
-
-      <div class="reveal stagger-4 bg-white rounded-2xl p-8 border border-gray-100 hover:border-accent-200 hover:shadow-xl hover:shadow-orange-500/5 transition-all duration-500 group">
-        <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center mb-5 group-hover:bg-purple-500 group-hover:scale-110 transition-all duration-500">
-          <svg class="w-7 h-7 text-purple-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-        </div>
-        <h3 class="font-heading font-bold text-lg mb-2">Disponible 7j/7</h3>
-        <p class="text-gray-500 text-sm leading-relaxed">Urgences le week-end et jours fériés inclus.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     BEFORE / AFTER
-════════════════════════════════════════════════════════════ -->
-<section class="py-24 lg:py-32 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid lg:grid-cols-2 gap-16 items-center">
-      <div class="reveal-left">
-        <span class="inline-flex items-center gap-2 bg-orange-100 text-accent-600 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
-          Nos réalisations
-        </span>
-        <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-dark mb-6">
-          Avant / <span class="gradient-text">Après</span>
-        </h2>
-        <p class="text-gray-500 text-lg leading-relaxed mb-8">
-          Découvrez nos transformations. Cette salle de bain a été entièrement rénovée en <strong class="text-dark">6 jours</strong> — douche italienne, carrelage moderne, robinetterie Grohe.
-        </p>
-        <div class="flex gap-4">
-          <div class="flex items-center gap-2 text-sm text-gray-500">
-            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-            Garantie décennale
-          </div>
-          <div class="flex items-center gap-2 text-sm text-gray-500">
-            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-            Devis gratuit
-          </div>
-        </div>
-      </div>
-      <div class="reveal-right">
-        <div class="ba-slider rounded-3xl h-[400px] shadow-2xl" id="ba-slider">
-          <div class="ba-after">
-            <img src="assets/img/avant-sdb.jpeg" alt="Avant rénovation" />
-          </div>
-          <div class="ba-before" id="ba-before">
-            <img src="assets/img/apres-sdb.jpeg" alt="Après rénovation" style="width:200%; max-width:none;" />
-          </div>
-          <div class="ba-handle" id="ba-handle">
-            <div class="ba-handle-circle">
-              <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"/></svg>
-            </div>
-          </div>
-          <span class="absolute bottom-4 left-4 bg-red-500/90 text-white text-xs font-bold px-3 py-1.5 rounded-full z-10 backdrop-blur-sm">AVANT</span>
-          <span class="absolute bottom-4 right-4 bg-green-500/90 text-white text-xs font-bold px-3 py-1.5 rounded-full z-10 backdrop-blur-sm">APRÈS</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     GOOGLE REVIEWS
-════════════════════════════════════════════════════════════ -->
-<section class="py-24 lg:py-32 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-16 reveal">
-      <span class="inline-flex items-center gap-2 bg-red-100 text-red-600 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
-        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-        Avis clients
-      </span>
-      <h2 class="font-heading font-800 text-3xl sm:text-4xl lg:text-5xl text-dark mb-4">
-        Ce que pensent nos clients de<br>
-        <span class="gradient-text">Dépannage 60</span>
-      </h2>
-    </div>
-
-    <!-- Google rating summary -->
-    <div class="flex flex-col items-center mb-12 reveal">
-      <div class="font-heading font-900 text-5xl text-dark mb-1">EXCELLENT</div>
-      <div class="flex items-center gap-1 mb-2">
-        <svg class="w-8 h-8 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-        <svg class="w-8 h-8 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-        <svg class="w-8 h-8 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-        <svg class="w-8 h-8 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-        <svg class="w-8 h-8 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-      </div>
-      <p class="text-gray-500 text-sm">Basée sur <strong class="text-dark">7 avis</strong></p>
-      <!-- Google logo -->
-      <svg class="mt-2 h-7" viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg">
-        <path d="M115.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18C71.25 34.32 81.24 25 93.5 25s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44S80.99 39.2 80.99 47.18c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44z" fill="#EA4335"/>
-        <path d="M163.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18c0-12.85 9.99-22.18 22.25-22.18s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44s-12.51 5.46-12.51 13.44c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44z" fill="#FBBC05"/>
-        <path d="M209.75 26.34v39.82c0 16.38-9.66 23.07-21.08 23.07-10.75 0-17.22-7.19-19.66-13.07l8.48-3.53c1.51 3.61 5.21 7.87 11.17 7.87 7.31 0 11.84-4.51 11.84-13v-3.19h-.34c-2.18 2.69-6.38 5.04-11.68 5.04-11.09 0-21.25-9.66-21.25-22.09 0-12.52 10.16-22.26 21.25-22.26 5.29 0 9.49 2.35 11.68 4.96h.34v-3.61h9.25zm-8.56 20.92c0-7.81-5.21-13.52-11.84-13.52-6.72 0-12.35 5.71-12.35 13.52 0 7.73 5.63 13.36 12.35 13.36 6.63 0 11.84-5.63 11.84-13.36z" fill="#4285F4"/>
-        <path d="M225 3v65h-9.5V3h9.5z" fill="#34A853"/>
-        <path d="M262.02 54.48l7.56 5.04c-2.44 3.61-8.32 9.83-18.48 9.83-12.6 0-22.01-9.74-22.01-22.18 0-13.19 9.49-22.18 20.92-22.18 11.51 0 17.14 9.16 18.98 14.11l1.01 2.52-29.65 12.28c2.27 4.45 5.8 6.72 10.75 6.72 4.96 0 8.4-2.44 10.92-6.14zm-23.27-7.98l19.82-8.23c-1.09-2.77-4.37-4.7-8.23-4.7-4.95 0-11.84 4.37-11.59 12.93z" fill="#EA4335"/>
-        <path d="M35.29 41.19V32H67c.31 1.64.47 3.58.47 5.68 0 7.06-1.93 15.79-8.15 22.01-6.05 6.3-13.78 9.66-24.02 9.66C16.32 69.35.36 53.89.36 34.91.36 15.93 16.32.47 35.3.47c10.5 0 17.98 4.12 23.6 9.49l-6.64 6.64c-4.03-3.78-9.49-6.72-16.97-6.72-13.86 0-24.7 11.17-24.7 25.03 0 13.86 10.84 25.03 24.7 25.03 8.99 0 14.11-3.61 17.39-6.89 2.66-2.66 4.41-6.46 5.1-11.65l-22.49-.21z" fill="#4285F4"/>
-      </svg>
-    </div>
-
-    <!-- Review cards carousel -->
-    <div class="overflow-hidden">
-      <div class="marquee-track" style="animation-duration:40s">
-        <!-- Card 1 -->
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-11 h-11 bg-green-600 rounded-full flex items-center justify-center text-white font-bold text-sm">SM</div>
-              <div>
-                <div class="font-semibold text-sm text-dark">Sophie M.</div>
-                <div class="text-xs text-gray-400">il y a 2 semaines</div>
-              </div>
-            </div>
-            <svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          </div>
-          <div class="flex items-center gap-0.5 mb-3">
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-4 h-4 ml-1 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          </div>
-          <p class="text-gray-600 text-sm leading-relaxed">Intervention rapide un dimanche matin pour une fuite sous évier. Tarif annoncé avant de commencer, travail propre. Je recommande !</p>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-11 h-11 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm">JL</div>
-              <div>
-                <div class="font-semibold text-sm text-dark">Jean-Pierre L.</div>
-                <div class="text-xs text-gray-400">il y a 1 mois</div>
-              </div>
-            </div>
-            <svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          </div>
-          <div class="flex items-center gap-0.5 mb-3">
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-4 h-4 ml-1 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          </div>
-          <p class="text-gray-600 text-sm leading-relaxed">Remplacement de mon chauffe-eau en moins de 2h. Très professionnel, explications claires sur le matériel posé. Excellent rapport qualité-prix.</p>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-11 h-11 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold text-sm">MD</div>
-              <div>
-                <div class="font-semibold text-sm text-dark">Martine D.</div>
-                <div class="text-xs text-gray-400">il y a 3 semaines</div>
-              </div>
-            </div>
-            <svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          </div>
-          <div class="flex items-center gap-0.5 mb-3">
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-4 h-4 ml-1 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          </div>
-          <p class="text-gray-600 text-sm leading-relaxed">Tableau électrique entièrement revu aux normes. Travail soigné, aucune mauvaise surprise sur la facture. Très satisfaite.</p>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-11 h-11 bg-red-600 rounded-full flex items-center justify-center text-white font-bold text-sm">TR</div>
-              <div>
-                <div class="font-semibold text-sm text-dark">Thomas R.</div>
-                <div class="text-xs text-gray-400">il y a 2 mois</div>
-              </div>
-            </div>
-            <svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          </div>
-          <div class="flex items-center gap-0.5 mb-3">
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-gray-200" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-          </div>
-          <p class="text-gray-600 text-sm leading-relaxed">Rénovation complète de la salle de bain. Délais respectés, beau résultat. Je referai appel à eux sans hésiter.</p>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-3">
-              <div class="w-11 h-11 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-sm">FB</div>
-              <div>
-                <div class="font-semibold text-sm text-dark">Francoise B.</div>
-                <div class="text-xs text-gray-400">il y a 1 semaine</div>
-              </div>
-            </div>
-            <svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-          </div>
-          <div class="flex items-center gap-0.5 mb-3">
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-            <svg class="w-4 h-4 ml-1 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-          </div>
-          <p class="text-gray-600 text-sm leading-relaxed">Urgence un vendredi soir, arrivée en 45 minutes. Problème réglé rapidement. Rassurante et efficace.</p>
-        </div>
-
-        <!-- Duplicate all for infinite loop -->
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 bg-green-600 rounded-full flex items-center justify-center text-white font-bold text-sm">SM</div><div><div class="font-semibold text-sm text-dark">Sophie M.</div><div class="text-xs text-gray-400">il y a 2 semaines</div></div></div><svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
-          <div class="flex items-center gap-0.5 mb-3"><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
-          <p class="text-gray-600 text-sm leading-relaxed">Intervention rapide un dimanche matin pour une fuite sous évier. Tarif annoncé avant de commencer, travail propre. Je recommande !</p>
-        </div>
-        <div class="review-card flex-shrink-0 w-[380px] bg-white rounded-2xl p-6 mx-3 border border-gray-100 shadow-sm">
-          <div class="flex items-center justify-between mb-4"><div class="flex items-center gap-3"><div class="w-11 h-11 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm">JL</div><div><div class="font-semibold text-sm text-dark">Jean-Pierre L.</div><div class="text-xs text-gray-400">il y a 1 mois</div></div></div><svg class="w-6 h-6" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
-          <div class="flex items-center gap-0.5 mb-3"><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
-          <p class="text-gray-600 text-sm leading-relaxed">Remplacement de mon chauffe-eau en moins de 2h. Très professionnel, explications claires. Excellent rapport qualité-prix.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     BRANDS MARQUEE
-════════════════════════════════════════════════════════════ -->
-<section class="py-16 bg-white border-y border-gray-100">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
-    <p class="text-center text-sm text-gray-400 font-medium tracking-wider uppercase">Nos marques partenaires</p>
-  </div>
-  <div class="overflow-hidden">
-    <div class="marquee-track marquee-reverse" style="animation-duration:35s">
-      <div class="flex items-center gap-16 px-8">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Legrand_logo.svg/200px-Legrand_logo.svg.png" alt="Legrand" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Schneider_Electric_2007.svg/200px-Schneider_Electric_2007.svg.png" alt="Schneider Electric" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Grohe_Logo.svg/200px-Grohe_Logo.svg.png" alt="Grohe" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Viessmann_logo.svg/200px-Viessmann_logo.svg.png" alt="Viessmann" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Geberit_logo.svg/200px-Geberit_logo.svg.png" alt="Geberit" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Hager_logo.svg/200px-Hager_logo.svg.png" alt="Hager" class="h-7 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-blue-600 transition-colors whitespace-nowrap">Atlantic</span>
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-red-600 transition-colors whitespace-nowrap">Thermor</span>
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-green-700 transition-colors whitespace-nowrap">De Dietrich</span>
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-blue-800 transition-colors whitespace-nowrap">Porcher</span>
-      </div>
-      <div class="flex items-center gap-16 px-8">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Legrand_logo.svg/200px-Legrand_logo.svg.png" alt="Legrand" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Schneider_Electric_2007.svg/200px-Schneider_Electric_2007.svg.png" alt="Schneider Electric" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Grohe_Logo.svg/200px-Grohe_Logo.svg.png" alt="Grohe" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Viessmann_logo.svg/200px-Viessmann_logo.svg.png" alt="Viessmann" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Geberit_logo.svg/200px-Geberit_logo.svg.png" alt="Geberit" class="h-8 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Hager_logo.svg/200px-Hager_logo.svg.png" alt="Hager" class="h-7 opacity-40 hover:opacity-100 transition-opacity grayscale hover:grayscale-0" />
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-blue-600 transition-colors whitespace-nowrap">Atlantic</span>
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-red-600 transition-colors whitespace-nowrap">Thermor</span>
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-green-700 transition-colors whitespace-nowrap">De Dietrich</span>
-        <span class="text-2xl font-heading font-bold text-gray-300 hover:text-blue-800 transition-colors whitespace-nowrap">Porcher</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     FAQ + IMAGE
-════════════════════════════════════════════════════════════ -->
-<section class="py-24 lg:py-32 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid lg:grid-cols-2 gap-16 items-start">
-      <!-- Left: Image + testimonial -->
-      <div class="reveal-left">
-        <div class="relative">
-          <img src="assets/img/portrait-atelier.jpeg" alt="Artisan Dépannage 60" class="w-full rounded-3xl shadow-2xl object-cover h-[500px]" />
-          <!-- Floating testimonial card -->
-          <div class="absolute -bottom-8 -right-4 lg:-right-8 bg-accent-500 text-white p-6 rounded-2xl shadow-xl max-w-xs">
-            <div class="text-4xl font-heading font-bold mb-1">"</div>
-            <p class="text-sm font-medium leading-relaxed mb-3">Salle de bain rénovée en une semaine, impeccable. Le plombier a été de bon conseil sur les équipements.</p>
-            <div class="flex items-center gap-2">
-              <div class="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center text-xs font-bold">SM</div>
-              <span class="text-xs text-white/80">Sophie M. — Compiègne</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right: FAQ -->
-      <div class="reveal-right">
-        <span class="inline-flex items-center gap-2 bg-orange-100 text-accent-600 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
-          FAQ
-        </span>
-        <h2 class="font-heading font-800 text-3xl lg:text-4xl text-dark mb-8">
-          Questions <span class="gradient-text">fréquentes</span>
-        </h2>
-
-        <div class="space-y-3">
-          <div class="faq-item bg-white rounded-xl border border-gray-100 overflow-hidden">
-            <button class="faq-btn w-full flex items-center justify-between p-5 text-left font-semibold text-dark hover:text-accent-500 transition-colors">
-              <span>Proposez-vous un devis gratuit ?</span>
-              <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="faq-answer px-5">
-              <p class="text-gray-500 text-sm leading-relaxed pb-5">Oui, tous nos devis sont gratuits et sans engagement. Nous vous communiquons le tarif exact avant toute intervention, y compris le coût des pièces et de la main-d'oeuvre.</p>
-            </div>
-          </div>
-
-          <div class="faq-item bg-white rounded-xl border border-gray-100 overflow-hidden">
-            <button class="faq-btn w-full flex items-center justify-between p-5 text-left font-semibold text-dark hover:text-accent-500 transition-colors">
-              <span>Quel est votre délai d'intervention ?</span>
-              <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="faq-answer px-5">
-              <p class="text-gray-500 text-sm leading-relaxed pb-5">Pour les urgences, nous intervenons en moins d'1 heure dans notre zone principale (Compiègne, Creil, Senlis). Pour les travaux planifiés, nous proposons un rendez-vous sous 48h.</p>
-            </div>
-          </div>
-
-          <div class="faq-item bg-white rounded-xl border border-gray-100 overflow-hidden">
-            <button class="faq-btn w-full flex items-center justify-between p-5 text-left font-semibold text-dark hover:text-accent-500 transition-colors">
-              <span>Intervenez-vous le week-end ?</span>
-              <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="faq-answer px-5">
-              <p class="text-gray-500 text-sm leading-relaxed pb-5">Oui, nous sommes disponibles 7j/7. Le samedi de 8h à 18h, et le dimanche et jours fériés sur appel pour les urgences.</p>
-            </div>
-          </div>
-
-          <div class="faq-item bg-white rounded-xl border border-gray-100 overflow-hidden">
-            <button class="faq-btn w-full flex items-center justify-between p-5 text-left font-semibold text-dark hover:text-accent-500 transition-colors">
-              <span>Quelles zones couvrez-vous ?</span>
-              <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="faq-answer px-5">
-              <p class="text-gray-500 text-sm leading-relaxed pb-5">Nous intervenons dans tout le département de l'Oise (60) : Compiègne, Creil, Beauvais, Senlis, Chantilly, Noyon, Clermont, Crépy-en-Valois, et toutes les communes environnantes.</p>
-            </div>
-          </div>
-
-          <div class="faq-item bg-white rounded-xl border border-gray-100 overflow-hidden">
-            <button class="faq-btn w-full flex items-center justify-between p-5 text-left font-semibold text-dark hover:text-accent-500 transition-colors">
-              <span>Vos installations sont-elles garanties ?</span>
-              <svg class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="faq-answer px-5">
-              <p class="text-gray-500 text-sm leading-relaxed pb-5">Oui, toutes nos interventions sont couvertes par notre assurance décennale. Nous n'utilisons que des pièces de marques reconnues (Grohe, Atlantic, Legrand, Schneider) avec garantie constructeur.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     CTA SECTION
-════════════════════════════════════════════════════════════ -->
-<section class="py-24 lg:py-32 bg-gradient-to-br from-[#0f172a] via-[#1e293b] to-[#0f172a] relative overflow-hidden">
-  <div class="absolute inset-0 opacity-10">
-    <div class="absolute top-10 left-10 w-72 h-72 bg-accent-500 rounded-full blur-[120px]"></div>
-    <div class="absolute bottom-10 right-10 w-96 h-96 bg-blue-500 rounded-full blur-[150px]"></div>
-  </div>
-
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal">
-    <h2 class="font-heading font-900 text-3xl sm:text-4xl lg:text-5xl text-white mb-6">
-      Un problème ? <span class="text-accent-400">On s'en charge.</span>
-    </h2>
-    <p class="text-white/60 text-lg mb-10 max-w-2xl mx-auto">
-      Devis gratuit en moins de 15 minutes, intervention rapide dans tout l'Oise. Appelez-nous ou demandez un devis en ligne.
+    <h1 class="font-heading font-bold text-white text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-[1.05] tracking-tight mb-6 reveal stagger-1">
+      Dépannage <span class="text-brand-500">Urgent</span><br />
+      <span class="text-white">24h/24, 7j/7</span>
+    </h1>
+    <p class="text-white/80 text-lg sm:text-xl font-light mb-3 reveal stagger-2">
+      Électricité · Chauffage · Plomberie · Climatisation
     </p>
-    <div class="flex flex-wrap justify-center gap-4">
-      <a href="tel:0761183322" class="group inline-flex items-center gap-3 bg-accent-500 hover:bg-accent-600 text-white px-10 py-5 rounded-full font-bold text-lg transition-all hover:scale-105 shadow-xl shadow-orange-500/30 float-cta">
-        <svg class="w-6 h-6 group-hover:rotate-12 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-        07 61 18 33 22
+    <p class="text-white/70 text-base sm:text-lg max-w-2xl mx-auto mb-10 reveal stagger-3">
+      Intervention rapide 24h/24 dans toute l'Oise (60). Devis gratuit et transparent, travail soigné.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="tel:0761183322" class="btn-primary">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        Appelez-nous
       </a>
-      <a href="contact.html" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/20 px-10 py-5 rounded-full font-bold text-lg transition-all">
-        Demander un devis gratuit
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      <a href="contact.html" class="btn-outline-light">
+        Demandez un devis
       </a>
     </div>
   </div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════
-     ZONE D'INTERVENTION
+     SERVICES — 4 cards grid
 ════════════════════════════════════════════════════════════ -->
-<section class="py-20 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
-    <h2 class="font-heading font-700 text-2xl lg:text-3xl text-dark mb-8">Zone d'intervention</h2>
-    <div class="flex flex-wrap justify-center gap-2 max-w-3xl mx-auto">
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Longueuil-Sainte-Marie</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Compiègne</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Creil</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Beauvais</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Senlis</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Chantilly</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Noyon</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Nogent-sur-Oise</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Clermont</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Crépy-en-Valois</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Pontpoint</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Verberie</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Chambly</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Lamorlaye</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Gouvieux</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Méru</span>
-      <span class="px-4 py-2 rounded-full bg-gray-100 text-gray-600 text-sm font-medium hover:bg-accent-500 hover:text-white transition-all cursor-default">Margny-lès-Compiègne</span>
+<section id="services" class="py-20 lg:py-28 bg-ink-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <div class="section-label justify-center"><span></span>Nos services</div>
+      <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl mb-4">Tous vos dépannages<br class="hidden sm:block" /> en un seul appel</h2>
+      <p class="text-ink-500 max-w-2xl mx-auto text-base">
+        Nos artisans qualifiés couvrent l'ensemble de vos besoins en dépannage, installation et rénovation dans l'Oise.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="service-card reveal stagger-1">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/electricite-tableau.jpeg" alt="Électricien dépannage" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="zap" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Électricité</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Panne électrique, court-circuit, installation défaillante ? Nos électriciens qualifiés interviennent rapidement pour sécuriser vos installations domestiques en urgence.</p>
+          <a href="electricite.html" class="btn-ghost">En savoir + <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal stagger-2">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/chauffe-eau.jpeg" alt="Dépannage chauffage" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="flame" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Chauffage</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Chaudière en panne, radiateur défaillant, problème de thermostat ? Nous rétablissons votre confort thermique dans les plus brefs délais.</p>
+          <a href="chauffage.html" class="btn-ghost">En savoir + <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal stagger-3">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/plomberie-installation.jpeg" alt="Dépannage plomberie" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="droplets" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Plomberie</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Fuite d'eau, canalisation bouchée, robinetterie défectueuse ? Nos plombiers expérimentés interviennent 24h/24 pour stopper les dégâts.</p>
+          <a href="plomberie.html" class="btn-ghost">En savoir + <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal stagger-4">
+        <div class="relative overflow-hidden h-52">
+          <img src="assets/img/renovation-sdb.jpeg" alt="Installation climatisation" class="service-img w-full h-full object-cover" />
+          <div class="absolute top-4 left-4 w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-lg">
+            <i data-lucide="snowflake" class="w-5 h-5 text-brand-600"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading font-semibold text-xl text-ink-900 mb-3">Climatisation</h3>
+          <p class="text-ink-500 text-sm leading-relaxed mb-5">Climatisation en panne, entretien préventif, installation ? Votre confort est notre mission avec une intervention soignée par nos techniciens spécialisés.</p>
+          <a href="chauffage.html#climatisation" class="btn-ghost">En savoir + <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MARQUES PARTENAIRES — bandeau défilant
+════════════════════════════════════════════════════════════ -->
+<section class="py-14 lg:py-16 bg-white border-y border-ink-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 text-center reveal">
+    <div class="section-label justify-center"><span></span>Marques partenaires</div>
+    <h2 class="font-heading font-bold text-ink-900 text-2xl sm:text-3xl lg:text-4xl">
+      Nous travaillons avec les <span class="text-brand-600">plus grandes marques</span>
+    </h2>
+    <p class="text-ink-500 mt-3 text-sm max-w-xl mx-auto">
+      Matériel professionnel certifié — garantie constructeur, qualité durable et conformité aux normes.
+    </p>
+  </div>
+
+  <div class="relative overflow-hidden">
+    <div class="brands-fade left"></div>
+    <div class="brands-fade right"></div>
+
+    <div class="brands-track">
+      <!-- Série 1 -->
+      <div class="brand-logo"><img src="assets/img/brands/legrand.png" alt="Legrand" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/hager.png" alt="Hager" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/schneider-electric.png" alt="Schneider Electric" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/grohe.png" alt="Grohe" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/geberit.png" alt="Geberit" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/jacob-delafon.jpg" alt="Jacob Delafon" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/viessmann.png" alt="Viessmann" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/saunier-duval.png" alt="Saunier Duval" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/daikin.png" alt="Daikin" loading="lazy" /></div>
+      <div class="brand-logo"><img src="assets/img/brands/mitsubishi-electric.png" alt="Mitsubishi Electric" loading="lazy" /></div>
+
+      <!-- Duplicate for infinite loop -->
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/legrand.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/hager.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/schneider-electric.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/grohe.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/geberit.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/jacob-delafon.jpg" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/viessmann.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/saunier-duval.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/daikin.png" alt="" loading="lazy" /></div>
+      <div class="brand-logo" aria-hidden="true"><img src="assets/img/brands/mitsubishi-electric.png" alt="" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     À PROPOS
+════════════════════════════════════════════════════════════ -->
+<section class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+      <div class="relative reveal-left">
+        <div class="relative rounded-2xl overflow-hidden aspect-[4/5] max-w-md mx-auto lg:mx-0">
+          <img src="assets/img/portrait-atelier.jpeg" alt="Artisan Dépannage 60" class="w-full h-full object-cover" />
+          <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur rounded-xl p-5 shadow-xl">
+            <div class="flex items-center gap-3">
+              <svg viewBox="0 0 48 48" class="w-10 h-10" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="logoGradAbout" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#ef4444"/>
+                    <stop offset="100%" stop-color="#b91c1c"/>
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#logoGradAbout)"/>
+                <path d="M24 11 L11 21 L11 37 H37 V21 Z" fill="white"/>
+                <g transform="translate(24 27) rotate(45)" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" fill="none">
+                  <path d="M-6 0 L6 0"/>
+                  <circle cx="-6.5" cy="0" r="1.8" fill="#0f172a"/>
+                  <path d="M6 -1.4 L8 -1.4 L8 1.4 L6 1.4" fill="#0f172a" stroke="none"/>
+                </g>
+                <path d="M26 15 L17 26 H22 L20 33 L29 22 H24 L26 15 Z" fill="#dc2626"/>
+                <circle cx="38" cy="38" r="7" fill="white"/>
+                <text x="38" y="40.6" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="8" fill="#dc2626">60</text>
+              </svg>
+              <div>
+                <div class="font-heading font-bold text-ink-900 text-lg leading-none">Dépannage <span class="text-brand-600">60</span></div>
+                <div class="text-ink-500 text-xs tracking-widest uppercase mt-1">Votre confiance, notre métier</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hidden sm:block absolute -bottom-8 -left-4 lg:-left-10 w-56 rounded-xl overflow-hidden shadow-2xl border-4 border-white">
+          <div class="relative aspect-[4/3]">
+            <img src="assets/img/artisan-camionnette.jpeg" alt="Équipe technique" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-ink-900/55 flex items-center justify-center">
+              <div class="text-center text-white px-2">
+                <div class="font-heading font-bold text-2xl">4</div>
+                <div class="text-[10px] tracking-widest uppercase">Corps de métiers</div>
+                <div class="text-[9px] text-white/70 mt-0.5">Élec · Chauf · Plomb · Clim</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-right">
+        <div class="section-label"><span></span>À propos</div>
+        <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl leading-tight mb-6">
+          Votre partenaire de<br />
+          <span class="text-brand-600">confiance</span> pour le dépannage
+        </h2>
+        <p class="text-ink-500 text-base leading-relaxed mb-8">
+          Depuis notre installation dans l'Oise, nous accompagnons les particuliers et professionnels du département dans toutes leurs urgences techniques. Notre équipe d'artisans qualifiés intervient rapidement avec un matériel professionnel et des pièces conformes aux normes.
+        </p>
+
+        <ul class="space-y-5 mb-10">
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="timer" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Intervention Rapide</h4>
+              <p class="text-ink-500 text-sm">Déplacement rapide en zone prioritaire, délai moyen moins d'1h.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="file-check" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Devis Transparent</h4>
+              <p class="text-ink-500 text-sm">Tarifs clairs communiqués avant toute intervention, sans surprise.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="badge-check" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Artisans Qualifiés</h4>
+              <p class="text-ink-500 text-sm">Électriciens, plombiers, chauffagistes certifiés et assurés décennale.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-50 rounded-lg flex items-center justify-center">
+              <i data-lucide="headphones" class="w-5 h-5 text-brand-600"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-semibold text-ink-900 text-base mb-0.5">Service 24h/24</h4>
+              <p class="text-ink-500 text-sm">Urgences prises en charge jour et nuit, week-end et jours fériés.</p>
+            </div>
+          </li>
+        </ul>
+
+        <a href="a-propos.html" class="btn-primary">Notre vision</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     AVANT / APRÈS
+════════════════════════════════════════════════════════════ -->
+<section class="py-20 lg:py-28 bg-ink-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+
+      <div class="lg:col-span-2 reveal-left">
+        <div class="section-label"><span></span>Avant / Après</div>
+        <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-[2.75rem] leading-tight mb-6">
+          Un travail qui <span class="text-brand-600">transforme</span> vraiment vos espaces
+        </h2>
+        <p class="text-ink-500 text-base leading-relaxed mb-6">
+          Rénovation complète de salle de bain réalisée par nos artisans dans l'Oise. Faites glisser la poignée pour découvrir la transformation : carrelage, plomberie, électricité et finitions — tout a été repensé.
+        </p>
+        <ul class="space-y-3 text-ink-700 text-sm mb-8">
+          <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600"></i>Plomberie refaite aux normes</li>
+          <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600"></i>Carrelage et faïence premium</li>
+          <li class="flex items-center gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-600"></i>Éclairage LED et prises étanches</li>
+        </ul>
+        <a href="contact.html" class="btn-primary">Demander un devis<i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+
+      <div class="lg:col-span-3 reveal-right">
+        <div id="ba-slider" class="ba-slider aspect-[16/10]">
+          <div class="ba-after"><img src="assets/img/apres-sdb.jpeg" alt="Après rénovation" /></div>
+          <div id="ba-before" class="ba-before"><img src="assets/img/avant-sdb.jpeg" alt="Avant rénovation" /></div>
+          <div class="ba-label before">Avant</div>
+          <div class="ba-label after">Après</div>
+          <div id="ba-handle" class="ba-handle">
+            <div class="ba-handle-circle">
+              <i data-lucide="move-horizontal" class="w-5 h-5"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STATS
+════════════════════════════════════════════════════════════ -->
+<section class="relative py-20 lg:py-28 overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="assets/img/electricite-tableau.jpeg" alt="" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-ink-900/85"></div>
+  </div>
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6 text-center">
+      <div class="reveal">
+        <div class="stat-number"><span class="counter" data-target="2000" data-format="true" data-suffix="+">0+</span></div>
+        <div class="text-white/70 text-sm tracking-widest uppercase mt-3">Interventions réalisées</div>
+      </div>
+      <div class="reveal stagger-1">
+        <div class="stat-number"><span class="counter" data-target="30" data-suffix="+">0+</span></div>
+        <div class="text-white/70 text-sm tracking-widest uppercase mt-3">Ans d'expérience</div>
+      </div>
+      <div class="reveal stagger-2">
+        <div class="stat-number"><span class="counter" data-target="100" data-suffix="%">0%</span></div>
+        <div class="text-white/70 text-sm tracking-widest uppercase mt-3">Clients satisfaits</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MARQUEE RED BANNER
+════════════════════════════════════════════════════════════ -->
+<section class="bg-brand-600 py-5 overflow-hidden">
+  <div class="marquee-track">
+    <div class="flex items-center gap-12 pr-12 text-white font-heading font-semibold text-lg tracking-wider uppercase whitespace-nowrap">
+      <span>Panne Électrique Et Court-Circuit</span><span class="text-white/40">•</span>
+      <span>Remplacement Tableau Électrique</span><span class="text-white/40">•</span>
+      <span>Installation Prises Et Éclairage</span><span class="text-white/40">•</span>
+      <span>Mise Aux Normes Électriques</span><span class="text-white/40">•</span>
+      <span>Dépannage Chaudière</span><span class="text-white/40">•</span>
+      <span>Fuite d'eau & Débouchage</span><span class="text-white/40">•</span>
+    </div>
+    <div class="flex items-center gap-12 pr-12 text-white font-heading font-semibold text-lg tracking-wider uppercase whitespace-nowrap" aria-hidden="true">
+      <span>Panne Électrique Et Court-Circuit</span><span class="text-white/40">•</span>
+      <span>Remplacement Tableau Électrique</span><span class="text-white/40">•</span>
+      <span>Installation Prises Et Éclairage</span><span class="text-white/40">•</span>
+      <span>Mise Aux Normes Électriques</span><span class="text-white/40">•</span>
+      <span>Dépannage Chaudière</span><span class="text-white/40">•</span>
+      <span>Fuite d'eau & Débouchage</span><span class="text-white/40">•</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CTA + CONTACT FORM
+════════════════════════════════════════════════════════════ -->
+<section class="relative py-20 lg:py-28 overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="assets/img/tableau-electrique.jpeg" alt="" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-ink-900/80"></div>
+  </div>
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+      <div class="reveal-left">
+        <h2 class="font-heading font-bold text-white text-3xl sm:text-4xl lg:text-5xl leading-tight mb-6">
+          Réservez maintenant une<br />
+          intervention <span class="text-brand-500 italic font-light">d'excellence</span>
+        </h2>
+        <p class="text-white/80 text-base leading-relaxed mb-8 max-w-lg">
+          Contactez-nous pour une intervention rapide et professionnelle. Devis gratuit par téléphone ou email.
+        </p>
+        <a href="tel:0761183322" class="btn-primary">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          Obtenez un devis par téléphone
+        </a>
+      </div>
+
+      <div class="reveal-right">
+        <form class="bg-ink-900/70 backdrop-blur border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4" onsubmit="event.preventDefault(); alert('Merci ! Nous vous rappelons sous 15 minutes.');">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="text" placeholder="Nom" class="form-field" required />
+            <input type="text" placeholder="Prénom" class="form-field" required />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="email" placeholder="Email" class="form-field" required />
+            <input type="tel" placeholder="Tél" class="form-field" required />
+          </div>
+          <input type="text" placeholder="Ville" class="form-field" />
+          <textarea placeholder="Message" rows="4" class="form-field resize-none"></textarea>
+          <button type="submit" class="w-full btn-primary">
+            Demander un devis
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROCESSUS
+════════════════════════════════════════════════════════════ -->
+<section class="py-20 lg:py-28 bg-ink-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <div class="section-label justify-center"><span></span>Processus de travail</div>
+      <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl mb-4">Inspections de <span class="text-brand-600">Sécurité</span><br class="hidden sm:block" /> et Qualité</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="process-card reveal stagger-1">
+        <div class="process-badge">01</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="search-check" class="w-6 h-6 text-brand-600"></i>
+        </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Vérifications</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Contrôle approfondi de vos installations avant et après intervention pour garantir un travail irréprochable.</p>
+      </div>
+      <div class="process-card reveal stagger-2">
+        <div class="process-badge">02</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="shield-check" class="w-6 h-6 text-brand-600"></i>
+        </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Conformité</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Respect des normes en vigueur et de la réglementation technique (NF C 15-100, DTU plomberie).</p>
+      </div>
+      <div class="process-card reveal stagger-3">
+        <div class="process-badge">03</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="award" class="w-6 h-6 text-brand-600"></i>
+        </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Certification</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Attestation de conformité délivrée après chaque intervention majeure pour votre tranquillité.</p>
+      </div>
+      <div class="process-card reveal stagger-4">
+        <div class="process-badge">04</div>
+        <div class="w-12 h-12 bg-brand-50 rounded-lg flex items-center justify-center mb-4">
+          <i data-lucide="shield" class="w-6 h-6 text-brand-600"></i>
+        </div>
+        <h3 class="font-heading font-semibold text-ink-900 text-lg mb-2">Garantie</h3>
+        <p class="text-ink-500 text-sm leading-relaxed">Sécurité des pièces et main d'œuvre selon réglementation : garantie décennale incluse.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NOTRE ÉQUIPE — Map
+════════════════════════════════════════════════════════════ -->
+<section class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start mb-12">
+      <div class="reveal-left">
+        <div class="section-label"><span></span>Notre équipe</div>
+        <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl leading-tight">
+          Une équipe d'artisans<br />
+          <span class="text-brand-600">qualifiés et certifiés</span>
+        </h2>
+      </div>
+      <div class="reveal-right">
+        <p class="text-ink-500 text-base leading-relaxed">
+          Nos artisans sont prêts à intervenir chez vous au plus vite pour vos urgences partout dans l'Oise et la Picardie. Tous sélectionnés sur critères de qualification, d'expérience et d'éthique professionnelle.
+        </p>
+      </div>
+    </div>
+
+    <div class="map-container reveal aspect-[16/7]">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=1.90%2C49.15%2C3.35%2C49.70&amp;layer=mapnik&amp;marker=49.4430%2C2.7237"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen
+        title="Zone d'intervention Dépannage 60"></iframe>
+      <a href="https://www.google.com/maps/place/Longueil-Sainte-Marie,+60126/@49.443,2.723,11z" target="_blank" rel="noopener" class="absolute top-4 right-4 z-10 inline-flex items-center gap-2 bg-white text-ink-900 px-4 py-2 rounded-full text-xs font-semibold shadow-lg hover:bg-brand-600 hover:text-white transition-colors">
+        <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Voir sur Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     AVIS
+════════════════════════════════════════════════════════════ -->
+<section class="py-20 lg:py-28 bg-ink-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <div class="section-label justify-center"><span></span>Avis</div>
+      <h2 class="font-heading font-bold text-ink-900 text-3xl sm:text-4xl lg:text-5xl mb-4">Ce que pensent nos clients<br class="hidden sm:block" /> de <span class="text-brand-600">Dépannage 60</span></h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+
+      <div class="review-card reveal stagger-1 flex flex-col items-center text-center justify-center py-8">
+        <div class="font-heading font-bold text-2xl text-ink-900 mb-1">EXCELLENT</div>
+        <div class="flex gap-0.5 my-2 text-brand-500">
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+        </div>
+        <div class="text-ink-600 text-xs">Basé sur 7 avis</div>
+        <div class="mt-4 flex items-center gap-1.5 text-ink-800 font-heading font-semibold">
+          <span class="text-[#4285F4]">G</span><span class="text-[#EA4335]">o</span><span class="text-[#FBBC05]">o</span><span class="text-[#4285F4]">g</span><span class="text-[#34A853]">l</span><span class="text-[#EA4335]">e</span>
+        </div>
+      </div>
+
+      <div class="review-card reveal stagger-2">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-9 h-9 rounded-full bg-brand-600 flex items-center justify-center text-white font-heading font-semibold text-sm">N</div>
+          <div>
+            <div class="font-semibold text-ink-900 text-sm">Nemi Boula</div>
+            <div class="text-ink-400 text-xs">il y a 1 mois</div>
+          </div>
+        </div>
+        <div class="flex gap-0.5 mb-3 text-brand-500">
+          <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+        </div>
+        <p class="text-ink-600 text-sm leading-relaxed">Actif et efficace, content de son intervention un samedi soir à 17h, je le recommande à tous.</p>
+      </div>
+
+      <div class="review-card reveal stagger-3">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-9 h-9 rounded-full bg-brand-600 flex items-center justify-center text-white font-heading font-semibold text-sm">J</div>
+          <div>
+            <div class="font-semibold text-ink-900 text-sm">Julien Granjon</div>
+            <div class="text-ink-400 text-xs">il y a 2 mois</div>
+          </div>
+        </div>
+        <div class="flex gap-0.5 mb-3 text-brand-500">
+          <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+        </div>
+        <p class="text-ink-600 text-sm leading-relaxed">Très belle présentation, bravo. Équipe professionnelle et à l'écoute, je recommande sans hésiter.</p>
+      </div>
+
+      <div class="review-card reveal stagger-4">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-9 h-9 rounded-full bg-brand-600 flex items-center justify-center text-white font-heading font-semibold text-sm">G</div>
+          <div>
+            <div class="font-semibold text-ink-900 text-sm">Giovanni Lo Cicero</div>
+            <div class="text-ink-400 text-xs">il y a 3 mois</div>
+          </div>
+        </div>
+        <div class="flex gap-0.5 mb-3 text-brand-500">
+          <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+        </div>
+        <p class="text-ink-600 text-sm leading-relaxed">Dépannage rapide et efficace. Merci pour votre professionnalisme et votre réactivité.</p>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-8 reveal">
+      <span class="text-ink-400 text-xs tracking-widest uppercase">Certifié par Trustindex</span>
     </div>
   </div>
 </section>
@@ -885,82 +854,100 @@
 <!-- ═══════════════════════════════════════════════════════════
      FOOTER
 ════════════════════════════════════════════════════════════ -->
-<footer class="bg-[#0f172a] text-white pt-16 pb-8">
+<footer class="bg-ink-900 text-white pt-16 pb-8">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
-      <!-- Col 1: Logo -->
-      <div>
-        <div class="flex items-center gap-2 mb-4">
-          <div class="w-10 h-10 bg-accent-500 rounded-xl flex items-center justify-center">
-            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
+
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3 mb-4">
+          <svg viewBox="0 0 48 48" class="w-11 h-11" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60">
+            <defs>
+              <linearGradient id="logoGradFoot" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ef4444"/>
+                <stop offset="100%" stop-color="#b91c1c"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#logoGradFoot)"/>
+            <path d="M24 11 L11 21 L11 37 H37 V21 Z" fill="white"/>
+            <g transform="translate(24 27) rotate(45)" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" fill="none">
+              <path d="M-6 0 L6 0"/>
+              <circle cx="-6.5" cy="0" r="1.8" fill="#0f172a"/>
+              <path d="M6 -1.4 L8 -1.4 L8 1.4 L6 1.4" fill="#0f172a" stroke="none"/>
+            </g>
+            <path d="M26 15 L17 26 H22 L20 33 L29 22 H24 L26 15 Z" fill="#dc2626"/>
+            <circle cx="38" cy="38" r="7" fill="white"/>
+            <text x="38" y="40.6" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="8" fill="#dc2626">60</text>
+          </svg>
+          <div>
+            <div class="font-heading font-bold text-lg leading-none uppercase">Dépannage <span class="text-brand-500">60</span></div>
+            <div class="text-white/50 text-[10px] tracking-[0.2em] uppercase mt-1">Artisans multi-services</div>
           </div>
-          <span class="font-heading font-bold text-xl">Dépannage <span class="text-accent-400">60</span></span>
         </div>
-        <p class="text-gray-400 text-sm leading-relaxed mb-4">Votre partenaire de confiance pour tous vos travaux de plomberie, électricité et chauffage dans l'Oise.</p>
-        <div class="flex gap-3">
-          <a href="#" class="w-9 h-9 bg-white/10 hover:bg-accent-500 rounded-lg flex items-center justify-center transition-all">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.77,7.46H14.5v-1.9c0-.9.6-1.1,1-1.1h3V.5h-4.33C10.24.5,9.5,3.44,9.5,5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4Z"/></svg>
+        <p class="text-white/60 text-sm leading-relaxed max-w-md mb-6">
+          Principales communes couvertes : Compiègne, Creil, Senlis, Beauvais, Chantilly, Noyon, Clermont, Méru, Pont-Sainte-Maxence, Longueil-Sainte-Marie.
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <a href="#" aria-label="Facebook" title="Facebook" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
           </a>
-          <a href="#" class="w-9 h-9 bg-white/10 hover:bg-accent-500 rounded-lg flex items-center justify-center transition-all">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12,2.16c3.2,0,3.58,0,4.85.07,3.25.15,4.77,1.69,4.92,4.92.06,1.27.07,1.65.07,4.85s0,3.58-.07,4.85c-.15,3.23-1.66,4.77-4.92,4.92-1.27.06-1.64.07-4.85.07s-3.58,0-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s0-3.58.07-4.85C2.38,3.92,3.9,2.38,7.15,2.23,8.42,2.18,8.8,2.16,12,2.16ZM12,0C8.74,0,8.33,0,7.05.07,2.7.27.27,2.69.07,7.05,0,8.33,0,8.74,0,12s0,3.67.07,4.95c.2,4.36,2.62,6.78,6.98,6.98C8.33,24,8.74,24,12,24s3.67,0,4.95-.07c4.35-.2,6.78-2.62,6.98-6.98C24,15.67,24,15.26,24,12s0-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67,0,15.26,0,12,0Zm0,5.84A6.16,6.16,0,1,0,18.16,12,6.16,6.16,0,0,0,12,5.84ZM12,16a4,4,0,1,1,4-4A4,4,0,0,1,12,16ZM18.41,4.15a1.44,1.44,0,1,0,1.44,1.44A1.44,1.44,0,0,0,18.41,4.15Z"/></svg>
+          <a href="#" aria-label="Instagram" title="Instagram" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
           </a>
-          <a href="#" class="w-9 h-9 bg-white/10 hover:bg-accent-500 rounded-lg flex items-center justify-center transition-all">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.88-2.88 2.89 2.89 0 012.88-2.88c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.48 6.3 6.3 0 001.86-4.49V8.74a8.18 8.18 0 004.72 1.5v-3.4a4.85 4.85 0 01-1-.15z"/></svg>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          </a>
+          <a href="#" aria-label="YouTube" title="YouTube" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
+          </a>
+          <a href="#" aria-label="TikTok" title="TikTok" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M19.321 5.562a5.122 5.122 0 0 1-3.414-1.267 5.121 5.121 0 0 1-1.537-2.898h-3.243v13.672a2.737 2.737 0 0 1-2.735 2.736 2.737 2.737 0 0 1-2.736-2.736 2.737 2.737 0 0 1 2.736-2.735c.284 0 .558.044.816.124v-3.298a5.998 5.998 0 0 0-.816-.057 6.034 6.034 0 0 0-6.033 6.033 6.034 6.034 0 0 0 6.033 6.033 6.034 6.034 0 0 0 6.033-6.033V9.146a8.347 8.347 0 0 0 4.896 1.576V7.48a4.87 4.87 0 0 1-.004-1.918z"/></svg>
+          </a>
+          <a href="#" aria-label="X" title="X (Twitter)" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://wa.me/33761183322" aria-label="WhatsApp" title="WhatsApp" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          </a>
+          <a href="#" aria-label="Google Business" title="Google Business" class="w-9 h-9 bg-white/10 hover:bg-brand-600 rounded-lg flex items-center justify-center transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12.24 10.285V14.4h6.806c-.275 1.765-2.056 5.174-6.806 5.174-4.095 0-7.439-3.389-7.439-7.574s3.345-7.574 7.439-7.574c2.33 0 3.891.989 4.785 1.849l3.254-3.138C18.189 1.186 15.479 0 12.24 0 5.48 0 0 5.48 0 12.24s5.48 12.24 12.24 12.24c7.065 0 11.76-4.965 11.76-11.955 0-.8-.085-1.42-.19-2.04z"/></svg>
           </a>
         </div>
       </div>
 
-      <!-- Col 2: Navigation -->
       <div>
-        <h4 class="font-heading font-semibold text-sm uppercase tracking-wider mb-4 text-white">Navigation</h4>
-        <ul class="space-y-2 text-sm text-gray-400">
-          <li><a href="index.html" class="hover:text-accent-400 transition-colors">Accueil</a></li>
-          <li><a href="plomberie.html" class="hover:text-accent-400 transition-colors">Plomberie</a></li>
-          <li><a href="electricite.html" class="hover:text-accent-400 transition-colors">Électricité</a></li>
-          <li><a href="chauffage.html" class="hover:text-accent-400 transition-colors">Chauffage</a></li>
-          <li><a href="a-propos.html" class="hover:text-accent-400 transition-colors">À propos</a></li>
-          <li><a href="contact.html" class="hover:text-accent-400 transition-colors">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 3: Contact -->
-      <div>
-        <h4 class="font-heading font-semibold text-sm uppercase tracking-wider mb-4 text-white">Contact</h4>
-        <ul class="space-y-3 text-sm text-gray-400">
-          <li class="flex items-center gap-2">
-            <svg class="w-4 h-4 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-            <a href="tel:0761183322" class="hover:text-accent-400 transition-colors">07 61 18 33 22</a>
-          </li>
-          <li class="flex items-center gap-2">
-            <svg class="w-4 h-4 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            <a href="mailto:testebudget@gmail.com" class="hover:text-accent-400 transition-colors">testebudget@gmail.com</a>
-          </li>
+        <h4 class="font-heading font-semibold text-sm uppercase tracking-widest mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-white/70">
           <li class="flex items-start gap-2">
-            <svg class="w-4 h-4 text-accent-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            Longueuil-Sainte-Marie, 60126
+            <i data-lucide="map-pin" class="w-4 h-4 text-brand-500 mt-0.5"></i>
+            <span>Longueil-Sainte-Marie, 60126<br />Oise · Hauts-de-France</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4 text-brand-500"></i>
+            <a href="tel:0761183322" class="hover:text-white">07 61 18 33 22</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-brand-500"></i>
+            <a href="mailto:contact@depannage60.fr" class="hover:text-white break-all">contact@depannage60.fr</a>
           </li>
         </ul>
       </div>
 
-      <!-- Col 4: Horaires -->
       <div>
-        <h4 class="font-heading font-semibold text-sm uppercase tracking-wider mb-4 text-white">Horaires</h4>
-        <ul class="space-y-2 text-sm text-gray-400">
-          <li class="flex justify-between"><span>Lun — Ven</span><span class="text-white font-medium">7h — 20h</span></li>
-          <li class="flex justify-between"><span>Samedi</span><span class="text-white font-medium">8h — 18h</span></li>
-          <li class="flex justify-between"><span>Dim & Urgences</span><span class="text-accent-400 font-medium">Sur appel</span></li>
+        <h4 class="font-heading font-semibold text-sm uppercase tracking-widest mb-4">Nos services</h4>
+        <ul class="space-y-2.5 text-sm text-white/70">
+          <li><a href="electricite.html" class="hover:text-brand-500">Électricité</a></li>
+          <li><a href="chauffage.html" class="hover:text-brand-500">Chauffage</a></li>
+          <li><a href="plomberie.html" class="hover:text-brand-500">Plomberie</a></li>
+          <li><a href="chauffage.html#climatisation" class="hover:text-brand-500">Climatisation</a></li>
+          <li><a href="a-propos.html" class="hover:text-brand-500">À propos</a></li>
+          <li><a href="contact.html" class="hover:text-brand-500">Contact</a></li>
         </ul>
-        <div class="mt-4 flex gap-2">
-          <span class="text-xs bg-white/10 px-3 py-1 rounded-full">Assuré</span>
-          <span class="text-xs bg-white/10 px-3 py-1 rounded-full">Garanti</span>
-        </div>
       </div>
     </div>
 
-    <!-- Bottom bar -->
-    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p class="text-gray-500 text-xs">&copy; 2025 Dépannage 60 — Tous droits réservés.</p>
-      <a href="mentions-legales.html" class="text-gray-500 hover:text-accent-400 text-xs transition-colors">Mentions légales</a>
+    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-white/40 text-xs">© 2025 Dépannage 60 — Tous droits réservés.</p>
+      <a href="mentions-legales.html" class="text-white/40 hover:text-white text-xs">Mentions légales</a>
     </div>
   </div>
 </footer>
@@ -969,150 +956,106 @@
      FLOATING MOBILE CTA
 ════════════════════════════════════════════════════════════ -->
 <div id="floating-cta" class="fixed bottom-6 right-6 z-50 lg:hidden opacity-0 translate-y-4 transition-all duration-500">
-  <a href="tel:0761183322" class="flex items-center justify-center w-14 h-14 bg-accent-500 text-white rounded-full shadow-xl float-cta">
-    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+  <a href="tel:0761183322" class="flex items-center justify-center w-14 h-14 bg-brand-600 text-white rounded-full float-cta">
+    <i data-lucide="phone" class="w-6 h-6"></i>
   </a>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════
-     JAVASCRIPT
+     JS
 ════════════════════════════════════════════════════════════ -->
 <script>
-(function() {
+  if (typeof lucide !== 'undefined') lucide.createIcons();
 
-  // ── Navbar scroll ──
   const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', function() {
-    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  window.addEventListener('scroll', function () {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
   });
 
-  // ── Mobile menu ──
   const burgerBtn = document.getElementById('burger-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   const burgerIcon = document.getElementById('burger-icon');
   const closeIcon = document.getElementById('close-icon');
-
-  burgerBtn.addEventListener('click', function() {
+  burgerBtn.addEventListener('click', function () {
     const isOpen = !mobileMenu.classList.contains('hidden');
-    if (isOpen) {
-      mobileMenu.classList.add('hidden');
-      burgerIcon.classList.remove('hidden');
-      closeIcon.classList.add('hidden');
-    } else {
-      mobileMenu.classList.remove('hidden');
-      burgerIcon.classList.add('hidden');
-      closeIcon.classList.remove('hidden');
-    }
+    mobileMenu.classList.toggle('hidden');
+    if (isOpen) { burgerIcon.classList.remove('hidden'); closeIcon.classList.add('hidden'); }
+    else { burgerIcon.classList.add('hidden'); closeIcon.classList.remove('hidden'); }
   });
 
-  // ── Mobile services sub-menu ──
-  var mobileServicesBtn = document.getElementById('mobile-services-btn');
-  var mobileServicesMenu = document.getElementById('mobile-services-menu');
-  var mobileServicesChevron = document.getElementById('mobile-services-chevron');
-  mobileServicesBtn.addEventListener('click', function() {
-    var isOpen = !mobileServicesMenu.classList.contains('hidden');
-    if (isOpen) { mobileServicesMenu.classList.add('hidden'); mobileServicesChevron.style.transform = ''; }
-    else { mobileServicesMenu.classList.remove('hidden'); mobileServicesChevron.style.transform = 'rotate(180deg)'; }
+  const ms = document.getElementById('mobile-services-btn');
+  const msMenu = document.getElementById('mobile-services-menu');
+  const msChev = document.getElementById('mobile-services-chevron');
+  if (ms) ms.addEventListener('click', function () {
+    msMenu.classList.toggle('hidden');
+    msChev.style.transform = msMenu.classList.contains('hidden') ? '' : 'rotate(180deg)';
   });
 
-  // ── Scroll reveal animations ──
-  var observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     });
   }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function (el) { io.observe(el); });
 
-  document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(function(el) {
-    observer.observe(el);
-  });
-
-  // ── Counter animation ──
-  var counterObserver = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
+  const cio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
       if (entry.isIntersecting) {
-        var el = entry.target;
-        var target = parseInt(el.dataset.target);
-        var suffix = el.dataset.suffix || '';
-        var format = el.dataset.format === 'true';
-        var duration = target > 1000 ? 2500 : 2000;
-        var start = performance.now();
-
+        const el = entry.target;
+        const target = parseInt(el.dataset.target);
+        const suffix = el.dataset.suffix || '';
+        const format = el.dataset.format === 'true';
+        const duration = target > 500 ? 2200 : 1800;
+        const start = performance.now();
         function animate(now) {
-          var progress = Math.min((now - start) / duration, 1);
-          var eased = 1 - Math.pow(1 - progress, 4); // ease-out
-          var current = Math.round(eased * target);
-          if (format) {
-            el.textContent = current.toLocaleString('fr-FR') + suffix;
-          } else {
-            el.textContent = current + suffix;
-          }
-          if (progress < 1) requestAnimationFrame(animate);
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 4);
+          const cur = Math.round(eased * target);
+          el.textContent = format ? cur.toLocaleString('fr-FR') + suffix : cur + suffix;
+          if (p < 1) requestAnimationFrame(animate);
         }
         requestAnimationFrame(animate);
-        counterObserver.unobserve(el);
+        cio.unobserve(el);
       }
     });
   }, { threshold: 0.5 });
+  document.querySelectorAll('.counter').forEach(function (el) { cio.observe(el); });
 
-  document.querySelectorAll('.counter').forEach(function(el) {
-    counterObserver.observe(el);
-  });
-
-  // ── FAQ accordion ──
-  document.querySelectorAll('.faq-btn').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var answer = btn.nextElementSibling;
-      var chevron = btn.querySelector('.faq-chevron');
-      var isOpen = answer.classList.contains('open');
-
-      // Close all others
-      document.querySelectorAll('.faq-answer').forEach(function(a) { a.classList.remove('open'); });
-      document.querySelectorAll('.faq-chevron').forEach(function(c) { c.classList.remove('open'); });
-
-      if (!isOpen) {
-        answer.classList.add('open');
-        chevron.classList.add('open');
-      }
-    });
-  });
-
-  // ── Before/After slider ──
-  var slider = document.getElementById('ba-slider');
-  var before = document.getElementById('ba-before');
-  var handle = document.getElementById('ba-handle');
-  if (slider && before && handle) {
-    var dragging = false;
-    function setPos(x) {
-      var rect = slider.getBoundingClientRect();
-      var pct = Math.min(Math.max((x - rect.left) / rect.width, 0.05), 0.95);
-      before.style.width = (pct * 100) + '%';
-      handle.style.left = (pct * 100) + '%';
+  // Before / After slider
+  (function () {
+    const slider = document.getElementById('ba-slider');
+    const before = document.getElementById('ba-before');
+    const handle = document.getElementById('ba-handle');
+    if (!slider || !before || !handle) return;
+    let dragging = false;
+    function setPos(clientX) {
+      const rect = slider.getBoundingClientRect();
+      let x = clientX - rect.left;
+      x = Math.max(0, Math.min(rect.width, x));
+      const pct = (x / rect.width) * 100;
+      const inset = 100 - pct;
+      before.style.clipPath = 'inset(0 ' + inset + '% 0 0)';
+      before.style.webkitClipPath = 'inset(0 ' + inset + '% 0 0)';
+      handle.style.left = pct + '%';
     }
-    handle.addEventListener('mousedown', function(e) { dragging = true; e.preventDefault(); });
-    handle.addEventListener('touchstart', function() { dragging = true; }, { passive: true });
-    window.addEventListener('mouseup', function() { dragging = false; });
-    window.addEventListener('touchend', function() { dragging = false; });
-    window.addEventListener('mousemove', function(e) { if (dragging) setPos(e.clientX); });
-    window.addEventListener('touchmove', function(e) { if (dragging) setPos(e.touches[0].clientX); }, { passive: true });
-    slider.addEventListener('click', function(e) { setPos(e.clientX); });
-  }
+    slider.addEventListener('mousedown', function (e) { dragging = true; setPos(e.clientX); });
+    window.addEventListener('mousemove', function (e) { if (dragging) setPos(e.clientX); });
+    window.addEventListener('mouseup', function () { dragging = false; });
+    slider.addEventListener('touchstart', function (e) { dragging = true; setPos(e.touches[0].clientX); }, { passive: true });
+    window.addEventListener('touchmove', function (e) { if (dragging) setPos(e.touches[0].clientX); }, { passive: true });
+    window.addEventListener('touchend', function () { dragging = false; });
+  })();
 
-  // ── Floating CTA on scroll ──
-  var floatingCta = document.getElementById('floating-cta');
-  window.addEventListener('scroll', function() {
-    if (window.scrollY > 600) {
-      floatingCta.style.opacity = '1';
-      floatingCta.style.transform = 'translateY(0)';
+  const fcta = document.getElementById('floating-cta');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 500) {
+      fcta.style.opacity = '1';
+      fcta.style.transform = 'translateY(0)';
     } else {
-      floatingCta.style.opacity = '0';
-      floatingCta.style.transform = 'translateY(16px)';
+      fcta.style.opacity = '0';
+      fcta.style.transform = 'translateY(16px)';
     }
   });
-
-})();
 </script>
 
 </body>
