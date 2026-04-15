@@ -122,14 +122,23 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-20">
       <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
-        <svg viewBox="0 0 48 48" class="w-8 h-8 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60" style="color:#0a1f44">
-          <g transform="rotate(-45 24 24)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="8" cy="24" r="4.5" fill="currentColor"/>
-            <circle cx="8" cy="24" r="1.6" fill="#ffffff" stroke="none"/>
-            <path d="M12.5 24 L32 24"/>
-            <path d="M32 19 L38 19 L38 22.5 L34 22.5 L34 25.5 L38 25.5 L38 29 L32 29 Z" fill="currentColor" stroke="none"/>
+        <svg viewBox="0 0 140 100" class="h-8 w-auto flex-shrink-0" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60" style="color:#0a1f44">
+          <!-- Arc rouge (3/4 de cercle ouvert a droite) -->
+          <path d="M 50 12 A 38 38 0 1 0 50 88" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+          <!-- 3 lignes de vitesse rouges -->
+          <rect x="72" y="28" width="58" height="9" rx="4.5" fill="#dc2626"/>
+          <rect x="82" y="46" width="48" height="9" rx="4.5" fill="#dc2626"/>
+          <rect x="72" y="64" width="58" height="9" rx="4.5" fill="#dc2626"/>
+          <!-- Cle a molette (currentColor) centree dans le cercle -->
+          <g fill="currentColor" transform="translate(24 50)">
+            <!-- Tete a fourche gauche (U ouvert a gauche) -->
+            <path d="M0 -11 L14 -11 L14 -4.5 L6 -4.5 L6 4.5 L14 4.5 L14 11 L0 11 Z"/>
+            <!-- Manche -->
+            <rect x="12" y="-5" width="22" height="10" rx="1.5"/>
+            <!-- Tete hexagonale droite -->
+            <polygon points="34,-9 44,-4.5 44,4.5 34,9 24,4.5 24,-4.5"/>
+            <circle cx="34" cy="0" r="3" fill="#ffffff"/>
           </g>
-          <path transform="rotate(18 24 24)" d="M28.5 7 L13 26 L21 26 L19 41 L34.5 21 L26.5 21 L28.5 7 Z" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
         </svg>
         <span class="font-kanit font-bold text-xl sm:text-2xl text-blue-950 tracking-tight">Dépannage 60</span>
       </a>
@@ -592,14 +601,23 @@
 
       <div class="lg:col-span-2">
         <div class="flex items-center gap-3 mb-4">
-          <svg viewBox="0 0 48 48" class="w-8 h-8 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60" style="color:#ffffff">
-          <g transform="rotate(-45 24 24)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="8" cy="24" r="4.5" fill="currentColor"/>
-            <circle cx="8" cy="24" r="1.6" fill="#ffffff" stroke="none"/>
-            <path d="M12.5 24 L32 24"/>
-            <path d="M32 19 L38 19 L38 22.5 L34 22.5 L34 25.5 L38 25.5 L38 29 L32 29 Z" fill="currentColor" stroke="none"/>
+          <svg viewBox="0 0 140 100" class="h-8 w-auto flex-shrink-0" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60" style="color:#ffffff">
+          <!-- Arc rouge (3/4 de cercle ouvert a droite) -->
+          <path d="M 50 12 A 38 38 0 1 0 50 88" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+          <!-- 3 lignes de vitesse rouges -->
+          <rect x="72" y="28" width="58" height="9" rx="4.5" fill="#dc2626"/>
+          <rect x="82" y="46" width="48" height="9" rx="4.5" fill="#dc2626"/>
+          <rect x="72" y="64" width="58" height="9" rx="4.5" fill="#dc2626"/>
+          <!-- Cle a molette (currentColor) centree dans le cercle -->
+          <g fill="currentColor" transform="translate(24 50)">
+            <!-- Tete a fourche gauche (U ouvert a gauche) -->
+            <path d="M0 -11 L14 -11 L14 -4.5 L6 -4.5 L6 4.5 L14 4.5 L14 11 L0 11 Z"/>
+            <!-- Manche -->
+            <rect x="12" y="-5" width="22" height="10" rx="1.5"/>
+            <!-- Tete hexagonale droite -->
+            <polygon points="34,-9 44,-4.5 44,4.5 34,9 24,4.5 24,-4.5"/>
+            <circle cx="34" cy="0" r="3" fill="#ffffff"/>
           </g>
-          <path transform="rotate(18 24 24)" d="M28.5 7 L13 26 L21 26 L19 41 L34.5 21 L26.5 21 L28.5 7 Z" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
         </svg>
           <span class="font-kanit font-bold text-xl text-white tracking-tight">Dépannage 60</span>
         </div>
