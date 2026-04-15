@@ -13,7 +13,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Kanit:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 
@@ -24,6 +24,7 @@
         extend: {
           fontFamily: {
             heading: ['Outfit', 'sans-serif'],
+            kanit: ['Kanit', 'sans-serif'],
             body: ['Inter', 'sans-serif'],
           },
           colors: {
@@ -132,21 +133,8 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-20">
       <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
-        <svg viewBox="0 0 48 48" class="w-11 h-11 drop-shadow-md" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60">
-          <rect width="48" height="48" rx="11" fill="#dc2626"/>
-          <g fill="#ffffff">
-            <rect x="20.5" y="6.5" width="7" height="15" rx="3.5"/>
-            <rect x="20.5" y="26.5" width="7" height="15" rx="3.5"/>
-            <rect x="6.5" y="20.5" width="15" height="7" rx="3.5"/>
-            <rect x="26.5" y="20.5" width="15" height="7" rx="3.5"/>
-            <circle cx="24" cy="24" r="8"/>
-          </g>
-          <text x="24" y="27.4" font-family="Outfit, system-ui, sans-serif" font-weight="900" font-size="9.5" fill="#dc2626" text-anchor="middle" letter-spacing="-0.4">60</text>
-        </svg>
-        <div class="leading-tight">
-          <div class="font-heading font-bold text-[15px] sm:text-base text-ink-900 tracking-tight uppercase">Dépannage <span class="text-brand-600">60</span></div>
-          <div class="hidden sm:block text-[10px] text-ink-500 tracking-[0.18em] uppercase font-medium">Artisans multi-services</div>
-        </div>
+        <i data-lucide="wrench" class="w-8 h-8 text-red-600" style="stroke-width:2.5"></i>
+        <span class="font-kanit font-bold text-xl sm:text-2xl text-blue-950 tracking-tight">Dépannage 60</span>
       </a>
 
       <div class="hidden lg:flex items-center gap-10">
@@ -483,21 +471,8 @@
 
       <div class="lg:col-span-2">
         <div class="flex items-center gap-3 mb-4">
-          <svg viewBox="0 0 48 48" class="w-11 h-11" xmlns="http://www.w3.org/2000/svg" aria-label="Dépannage 60">
-          <rect width="48" height="48" rx="11" fill="#dc2626"/>
-          <g fill="#ffffff">
-            <rect x="20.5" y="6.5" width="7" height="15" rx="3.5"/>
-            <rect x="20.5" y="26.5" width="7" height="15" rx="3.5"/>
-            <rect x="6.5" y="20.5" width="15" height="7" rx="3.5"/>
-            <rect x="26.5" y="20.5" width="15" height="7" rx="3.5"/>
-            <circle cx="24" cy="24" r="8"/>
-          </g>
-          <text x="24" y="27.4" font-family="Outfit, system-ui, sans-serif" font-weight="900" font-size="9.5" fill="#dc2626" text-anchor="middle" letter-spacing="-0.4">60</text>
-        </svg>
-          <div>
-            <div class="font-heading font-bold text-lg leading-none uppercase">Dépannage <span class="text-brand-500">60</span></div>
-            <div class="text-white/50 text-[10px] tracking-[0.2em] uppercase mt-1">Artisans multi-services</div>
-          </div>
+          <i data-lucide="wrench" class="w-8 h-8 text-red-600" style="stroke-width:2.5"></i>
+          <span class="font-kanit font-bold text-xl text-white tracking-tight">Dépannage 60</span>
         </div>
         <p class="text-white/60 text-sm leading-relaxed max-w-md mb-6">
           Principales communes couvertes : Compiègne, Creil, Senlis, Beauvais, Chantilly, Noyon, Clermont, Méru, Pont-Sainte-Maxence, Longueil-Sainte-Marie.
